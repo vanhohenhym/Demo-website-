@@ -1,20 +1,10 @@
 "use client";
 
 import React, { useEffect, useId, useRef, useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { AlertTriangle, GitCompareArrows, Trash2, X } from "lucide-react";
+import { SafeProductImage } from "@/components/catalog/SafeProductImage";
 import { useCompare } from "@/components/compare/CompareProvider";
-
-function isRenderableImageUrl(url?: string): url is string {
-  if (!url) return false;
-  const trimmed = url.trim();
-  return (
-    trimmed.startsWith("https://") ||
-    trimmed.startsWith("http://") ||
-    trimmed.startsWith("data:image/")
-  );
-}
 
 export function CompareBar() {
   const {
@@ -110,19 +100,17 @@ export function CompareBar() {
                     className="flex shrink-0 items-center gap-2 rounded-control border border-brand-border bg-brand-grayBg/50 px-2 py-1 max-w-[190px] sm:max-w-[210px]"
                   >
                     <div className="relative flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded bg-white border border-brand-border/60">
-                      {isRenderableImageUrl(item.imageUrl) ? (
-                        <Image
-                          src={item.imageUrl}
-                          alt={item.imageAlt || item.name}
-                          fill
-                          sizes="32px"
-                          className="object-contain p-0.5"
-                        />
-                      ) : (
-                        <span className="text-[9px] font-bold uppercase text-brand-textMuted">
-                          {item.brand.slice(0, 3)}
-                        </span>
-                      )}
+                      <SafeProductImage
+                        src={item.imageUrl}
+                        alt={item.imageAlt || item.name}
+                        sizes="32px"
+                        className="object-contain p-0.5"
+                        fallback={
+                          <span className="text-[9px] font-bold uppercase text-brand-textMuted">
+                            {item.brand.slice(0, 3)}
+                          </span>
+                        }
+                      />
                     </div>
                     <span className="min-w-0 flex-1 truncate text-[11px] font-medium text-brand-textMain">
                       {item.name}

@@ -1,22 +1,12 @@
 "use client";
 
 import React, { useEffect, useMemo, useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { Plus, SlidersHorizontal, Trash2, X } from "lucide-react";
 import { buildCompareRows } from "@/lib/compare/compare";
+import { SafeProductImage } from "@/components/catalog/SafeProductImage";
 import { useCompare } from "@/components/compare/CompareProvider";
 import { Button } from "@/components/ui/Button";
-
-function isRenderableImageUrl(url?: string): url is string {
-  if (!url) return false;
-  const trimmed = url.trim();
-  return (
-    trimmed.startsWith("https://") ||
-    trimmed.startsWith("http://") ||
-    trimmed.startsWith("data:image/")
-  );
-}
 
 export function CompareTable() {
   const {
@@ -174,19 +164,17 @@ export function CompareTable() {
                           href={`/product/${item.slug}`}
                           className="relative flex h-24 w-24 items-center justify-center overflow-hidden rounded border border-brand-border/60 bg-white p-1.5 hover:border-brand-blue"
                         >
-                          {isRenderableImageUrl(item.imageUrl) ? (
-                            <Image
-                              src={item.imageUrl}
-                              alt={item.imageAlt || item.name}
-                              fill
-                              sizes="96px"
-                              className="object-contain p-1.5"
-                            />
-                          ) : (
-                            <span className="text-xs font-bold uppercase text-brand-textMuted">
-                              {item.brand}
-                            </span>
-                          )}
+                          <SafeProductImage
+                            src={item.imageUrl}
+                            alt={item.imageAlt || item.name}
+                            sizes="96px"
+                            className="object-contain p-1.5"
+                            fallback={
+                              <span className="text-xs font-bold uppercase text-brand-textMuted">
+                                {item.brand}
+                              </span>
+                            }
+                          />
                         </Link>
                         <button
                           type="button"

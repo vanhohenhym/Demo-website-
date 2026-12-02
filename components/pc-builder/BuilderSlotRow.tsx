@@ -1,8 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
-import Image from "next/image";
 import {
   AlertTriangle,
   Cpu,
@@ -12,6 +11,7 @@ import {
   RefreshCw,
   Trash2,
 } from "lucide-react";
+import { SafeProductImage } from "@/components/catalog/SafeProductImage";
 import { Badge } from "@/components/ui/Badge";
 import type {
   BuilderSlotDefinition,
@@ -31,16 +31,6 @@ function formatPrice(amount: number): string {
   return `${amount.toLocaleString("en-US")}৳`;
 }
 
-function isRenderableImageUrl(url?: string): url is string {
-  if (!url) return false;
-  const trimmed = url.trim();
-  return (
-    trimmed.startsWith("https://") ||
-    trimmed.startsWith("http://") ||
-    trimmed.startsWith("data:image/")
-  );
-}
-
 export function BuilderSlotRow({
   slotDef,
   evaluation,
@@ -48,38 +38,37 @@ export function BuilderSlotRow({
   onRemove,
   onQuantityChange,
 }: BuilderSlotRowProps) {
-  const [failedImageUrl, setFailedImageUrl] = useState<string | null>(null);
   const product = evaluation?.product;
   const primaryImage = product?.images[0];
-  const hasRenderableImage =
-    Boolean(product) &&
-    primaryImage !== undefined &&
-    isRenderableImageUrl(primaryImage.url) &&
-    failedImageUrl !== primaryImage.url;
   const quantity = evaluation?.quantity ?? 1;
 
   return (
     <div className="p-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between hover:bg-gray-50/60 transition-colors">
       {/* Left: Slot identity + selected product */}
       <div className="flex items-start sm:items-center gap-3 min-w-0 flex-1">
-        <div className="relative h-12 w-12 rounded-control border border-brand-border bg-gray-50 flex items-center justify-center flex-shrink-0 overflow-hidden">
-          {product && primaryImage && hasRenderableImage ? (
-            <Image
-              src={primaryImage.url}
-              alt={primaryImage.alt || product.name}
-              fill
-              sizes="48px"
+        {product ? (
+          <Link
+            href={`/product/${product.slug}`}
+            aria-label={`View ${product.name}`}
+            className="relative h-16 w-16 rounded-control border border-brand-border bg-white flex items-center justify-center flex-shrink-0 overflow-hidden hover:border-brand-blue transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
+          >
+            <SafeProductImage
+              src={primaryImage?.url}
+              alt={primaryImage?.alt || product.name}
+              sizes="64px"
               className="object-contain p-1"
-              onError={() => setFailedImageUrl(primaryImage.url)}
+              fallback={
+                <Cpu className="h-6 w-6 text-brand-blue" aria-hidden="true" />
+              }
             />
-          ) : product ? (
-            <Cpu className="h-5 w-5 text-brand-blue" aria-hidden="true" />
-          ) : (
+          </Link>
+        ) : (
+          <div className="relative h-16 w-16 rounded-control border border-brand-border bg-gray-50 flex items-center justify-center flex-shrink-0 overflow-hidden">
             <span className="text-[10px] font-bold text-gray-400 uppercase">
               {slotDef.id.slice(0, 4)}
             </span>
-          )}
-        </div>
+          </div>
+        )}
 
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2">

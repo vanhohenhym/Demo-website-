@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-12-02] - PC Builder & Compare Relative Image Thumbnail Fix
+### Changed
+- `components/pc-builder/BuilderSlotRow.tsx`, `components/compare/CompareBar.tsx`, `components/compare/CompareTable.tsx`: Removed stale local `isRenderableImageUrl()` duplicates that rejected relative `/api/cms/media/` and `/images/catalog/` paths, switched all three to `<SafeProductImage />` (direct unoptimized rendering on Cloudflare Workers + SVG fallback), and upgraded PC Builder slot thumbnails to clickable `64×64` product links.
+- Updated `docs/CHANGELOG.md`.
+
 ## [2026-12-02] - 210-Product Real WebP Catalog, Expanded Brands & Unoptimized Catalog Assets
 ### Changed
 - `data/brands.json`: Added 14 category-specific brands (`Apple`, `Dell`, `HP`, `Lenovo`, `TP-Link`, `Hikvision`, `Canon`, `Sony`, `Microsoft`, `Razer`, `Seagate`, `Crucial`, `Cooler Master`, `Anker`) alongside the 17 core PC component brands (`31` total).
