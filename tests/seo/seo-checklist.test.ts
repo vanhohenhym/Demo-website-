@@ -316,6 +316,20 @@ describe("SEO checklist & production readiness", () => {
       };
       const absoluteSchema = getProductSchema(absoluteImageProduct);
       assert.equal(absoluteSchema.image, absoluteImageUrl);
+
+      // Multiple absolute images produce an array preserving upload order
+      const multiImageProduct: Product = {
+        ...pricedProduct,
+        images: [
+          { url: "https://cdn.example.com/products/cpu-front.jpg", alt: "Front" },
+          { url: "https://cdn.example.com/products/cpu-back.jpg", alt: "Back" },
+        ],
+      };
+      const multiSchema = getProductSchema(multiImageProduct);
+      assert.deepEqual(multiSchema.image, [
+        "https://cdn.example.com/products/cpu-front.jpg",
+        "https://cdn.example.com/products/cpu-back.jpg",
+      ]);
     });
 
     it("getItemListSchema() returns valid ItemList JSON-LD with positions", () => {

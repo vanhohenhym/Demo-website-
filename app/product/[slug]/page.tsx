@@ -17,7 +17,7 @@ import { getProductSchema } from "@/lib/seo/schema";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ProductCard } from "@/components/catalog/ProductCard";
-import { SafeProductImage } from "@/components/catalog/SafeProductImage";
+import { ProductImageGallery } from "@/components/catalog/ProductImageGallery";
 import { isRenderableImageUrl } from "@/lib/cms/image-url";
 import { CompareButton } from "@/components/compare/CompareButton";
 
@@ -213,55 +213,6 @@ function buildSpecRows(product: Product): SpecRow[] {
   return rows;
 }
 
-function ProductImageFallback({
-  brand,
-  categoryName,
-}: {
-  brand: string;
-  categoryName: string;
-}) {
-  return (
-    <div
-      role="img"
-      aria-label={`${brand} ${categoryName} product illustration`}
-      className="flex h-full w-full flex-col items-center justify-center rounded-md bg-gradient-to-b from-slate-50 to-slate-100 p-6"
-    >
-      <svg
-        viewBox="0 0 180 130"
-        className="h-44 w-full max-w-[200px] drop-shadow-sm"
-        aria-hidden="true"
-        focusable="false"
-      >
-        <rect
-          x="26"
-          y="20"
-          width="128"
-          height="90"
-          rx="10"
-          fill="#1e293b"
-          stroke="#334155"
-          strokeWidth="2.5"
-        />
-        <rect
-          x="40"
-          y="34"
-          width="100"
-          height="62"
-          rx="6"
-          fill="#0f172a"
-          stroke="#475569"
-          strokeWidth="1.5"
-        />
-        <circle cx="90" cy="65" r="20" fill="#1e3a8a" stroke="#38bdf8" strokeWidth="2" />
-        <circle cx="90" cy="65" r="7" fill="#ef4a23" />
-      </svg>
-      <span className="mt-2 rounded bg-white px-2.5 py-0.5 text-[11px] font-bold tracking-wider text-slate-600 shadow-sm ring-1 ring-slate-200">
-        {brand.toUpperCase()}
-      </span>
-    </div>
-  );
-}
-
 export async function generateMetadata({
   params,
   searchParams,
@@ -322,7 +273,6 @@ export default async function ProductDetailPage({
     .filter((p) => p.id !== product.id)
     .slice(0, 4);
 
-  const primaryImage = product.images[0];
   const availabilityBadge = getAvailabilityBadge(product.availability);
   const builderSlot = mapComponentTypeToBuilderSlot(product.componentType);
   const specRows = buildSpecRows(product);
@@ -383,23 +333,15 @@ export default async function ProductDetailPage({
 
       {/* Primary Product Overview Card */}
       <section className="grid grid-cols-1 gap-6 rounded-card border border-brand-border bg-white p-5 shadow-card lg:grid-cols-12">
-        {/* Image Frame */}
+        {/* Image Gallery */}
         <div className="lg:col-span-5">
-          <div className="relative flex h-72 w-full items-center justify-center overflow-hidden rounded-card border border-brand-border/70 bg-white p-4 sm:h-80">
-            <SafeProductImage
-              src={primaryImage?.url}
-              alt={primaryImage?.alt || product.name}
-              sizes="(max-width: 1024px) 100vw, 40vw"
-              priority
-              className="object-contain p-4"
-              fallback={
-                <ProductImageFallback
-                  brand={product.brand}
-                  categoryName={product.categoryName}
-                />
-              }
-            />
-          </div>
+          <ProductImageGallery
+            images={product.images}
+            productName={product.name}
+            brand={product.brand}
+            categoryName={product.categoryName}
+            priority
+          />
         </div>
 
         {/* Product Info */}

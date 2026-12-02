@@ -39,10 +39,19 @@ export function getBreadcrumbSchema(items: Array<{ name: string; url: string }>)
 }
 
 export function getProductSchema(product: Product) {
-  const imageUrl = product.images?.[0]?.url?.trim();
-  const hasAbsoluteImage =
-    typeof imageUrl === "string" &&
-    (imageUrl.startsWith("https://") || imageUrl.startsWith("http://"));
+  const absoluteImages = (product.images ?? [])
+    .map((img) => img.url?.trim())
+    .filter(
+      (url): url is string =>
+        typeof url === "string" &&
+        (url.startsWith("https://") || url.startsWith("http://"))
+    );
+  const imageProp =
+    absoluteImages.length > 1
+      ? absoluteImages
+      : absoluteImages.length === 1
+        ? absoluteImages[0]
+        : undefined;
   const effectivePrice =
     product.price !== undefined &&
     product.salePrice !== undefined &&
@@ -61,7 +70,7 @@ export function getProductSchema(product: Product) {
     "@context": "https://schema.org",
     "@type": "Product",
     name: product.name,
-    ...(hasAbsoluteImage ? { image: imageUrl } : {}),
+    ...(imageProp ? { image: imageProp } : {}),
     description: product.shortDescription || product.name,
     sku: product.sku,
     brand: {

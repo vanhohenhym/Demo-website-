@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-12-02] - Multi-Image Product Gallery & Fullscreen Lightbox
+### Added
+- `components/catalog/ProductImageGallery.tsx`: Client gallery component displaying the primary image stage, overlaid previous/next navigation arrows, an image counter pill, clickable thumbnail strip below the main image, and a fullscreen keyboard-accessible lightbox modal (`Escape`, `ArrowLeft`, `ArrowRight`, and focus restoration).
+### Changed
+- `app/product/[slug]/page.tsx`: Replaced static `product.images[0]` rendering with `<ProductImageGallery />` so all uploaded product photos appear and switch interactively on Product Detail Pages.
+- `components/admin/LiveProductPreview.tsx`: Replaced the temporary text `"Image 1 / Image 2"` switcher in `Product Detail Page View` with `<ProductImageGallery compact />` for full storefront parity inside `/admin`.
+- `lib/seo/schema.ts` & `tests/seo/seo-checklist.test.ts`: Updated `getProductSchema()` to output an `image` URL array when multiple absolute image URLs exist while preserving single-string behavior for single-image products.
+- Updated `docs/COMPONENTS.md` and `docs/CHANGELOG.md`.
+
 ## [2026-11-28] - Component Sub-Category Menu & `/category/component` Navigation
 ### Added
 - `lib/cms/component-categories.ts`: Canonical `COMPONENT_SUBCATEGORIES` (16 PC component categories: `Processor`, `CPU Cooler`, `Motherboard`, `Graphics Card`, `RAM (Desktop)`, `RAM (Laptop)`, `Power Supply`, `Hard Disk Drive`, `Portable Hard Disk Drive`, `SSD`, `Portable SSD`, `Casing`, `Casing Cooler`, `Optical Disk Drive`, `Vertical GPU Holder`, `Water / Liquid Cooling`), `COMPONENT_MENU_ITEMS` (+ `Show All Component`), `resolveComponentCategoryLabel()`, and `buildMissingComponentSeedCategories()` re-exported via `lib/cms/index.ts`.

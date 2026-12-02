@@ -21,7 +21,7 @@ import type {
   RawAdapterProduct,
 } from "@/lib/cms/types";
 import { ProductCard } from "@/components/catalog/ProductCard";
-import { SafeProductImage } from "@/components/catalog/SafeProductImage";
+import { ProductImageGallery } from "@/components/catalog/ProductImageGallery";
 import {
   parseOptionalNumber,
   parseOptionalPositivePrice,
@@ -162,62 +162,6 @@ function buildSpecRows(product: Product): SpecRow[] {
   return rows;
 }
 
-function PreviewImageFallback({
-  brand,
-  categoryName,
-}: {
-  brand: string;
-  categoryName: string;
-}) {
-  return (
-    <div
-      role="img"
-      aria-label={`${brand} ${categoryName} product illustration`}
-      className="flex h-full w-full flex-col items-center justify-center rounded-md bg-gradient-to-b from-slate-50 to-slate-100 p-4"
-    >
-      <svg
-        viewBox="0 0 180 130"
-        className="h-32 w-full max-w-[160px] drop-shadow-sm"
-        aria-hidden="true"
-        focusable="false"
-      >
-        <rect
-          x="26"
-          y="20"
-          width="128"
-          height="90"
-          rx="10"
-          fill="#1e293b"
-          stroke="#334155"
-          strokeWidth="2.5"
-        />
-        <rect
-          x="40"
-          y="34"
-          width="100"
-          height="62"
-          rx="6"
-          fill="#0f172a"
-          stroke="#475569"
-          strokeWidth="1.5"
-        />
-        <circle
-          cx="90"
-          cy="65"
-          r="20"
-          fill="#1e3a8a"
-          stroke="#38bdf8"
-          strokeWidth="2"
-        />
-        <circle cx="90" cy="65" r="7" fill="#ef4a23" />
-      </svg>
-      <span className="mt-2 rounded bg-white px-2.5 py-0.5 text-[10px] font-bold tracking-wider text-slate-600 shadow-sm ring-1 ring-slate-200">
-        {brand.toUpperCase()}
-      </span>
-    </div>
-  );
-}
-
 function sanitizePreviewHtml(html: string): string {
   return html
     .replace(/<script[\s\S]*?>[\s\S]*?<\/script>/gi, "")
@@ -236,7 +180,6 @@ export function LiveProductPreview({
   onPublish,
 }: LiveProductPreviewProps) {
   const [viewMode, setViewMode] = useState<PreviewViewMode>("card");
-  const [selectedImageIdx, setSelectedImageIdx] = useState(0);
 
   const normalizedProduct = useMemo(() => {
     const matchedCat = categories.find((c) => c.slug === form.categorySlug);
@@ -286,9 +229,6 @@ export function LiveProductPreview({
     [normalizedProduct]
   );
 
-  const activeImageIndex =
-    selectedImageIdx < normalizedProduct.images.length ? selectedImageIdx : 0;
-  const activeImage = normalizedProduct.images[activeImageIndex];
   const availabilityBadge = getAvailabilityBadge(normalizedProduct.availability);
 
   const hasValidPrice =
@@ -481,40 +421,13 @@ export function LiveProductPreview({
 
             {/* Simulated PDP Overview Card */}
             <div className="space-y-4 rounded-card border border-brand-border bg-white p-4 shadow-card">
-              <div className="space-y-2">
-                <div className="relative flex h-56 w-full items-center justify-center overflow-hidden rounded-card border border-brand-border/70 bg-white p-3">
-                  <SafeProductImage
-                    src={activeImage?.url}
-                    alt={activeImage?.alt || normalizedProduct.name}
-                    sizes="360px"
-                    className="object-contain p-3"
-                    fallback={
-                      <PreviewImageFallback
-                        brand={normalizedProduct.brand}
-                        categoryName={normalizedProduct.categoryName}
-                      />
-                    }
-                  />
-                </div>
-                {normalizedProduct.images.length > 1 ? (
-                  <div className="flex flex-wrap gap-1.5">
-                    {normalizedProduct.images.map((img, idx) => (
-                      <button
-                        key={`${img.url}-${idx}`}
-                        type="button"
-                        onClick={() => setSelectedImageIdx(idx)}
-                        className={`rounded border px-2 py-1 text-[10px] font-medium ${
-                          idx === activeImageIndex
-                            ? "border-brand-orange bg-brand-orange/10 text-brand-orange"
-                            : "border-brand-border bg-white text-brand-textMuted hover:border-brand-blue"
-                        }`}
-                      >
-                        Image {idx + 1}
-                      </button>
-                    ))}
-                  </div>
-                ) : null}
-              </div>
+              <ProductImageGallery
+                compact
+                images={normalizedProduct.images}
+                productName={normalizedProduct.name}
+                brand={normalizedProduct.brand}
+                categoryName={normalizedProduct.categoryName}
+              />
 
               <div className="space-y-3">
                 <div className="flex flex-wrap items-center gap-2 text-xs">
