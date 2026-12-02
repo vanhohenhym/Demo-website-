@@ -151,5 +151,131 @@
     "skuPrefixes": ["LOG-"],
     "featured": false,
     "order": 17
+  },
+  {
+    "name": "Apple",
+    "slug": "apple",
+    "logo": "/images/brands/apple.png",
+    "aliases": ["APPLE", "Apple Inc."],
+    "skuPrefixes": ["APL-", "APP-"],
+    "featured": false,
+    "order": 18
+  },
+  {
+    "name": "Dell",
+    "slug": "dell",
+    "logo": "/images/brands/dell.png",
+    "aliases": ["DELL", "Alienware"],
+    "skuPrefixes": ["DEL-", "AW-"],
+    "featured": false,
+    "order": 19
+  },
+  {
+    "name": "HP",
+    "slug": "hp",
+    "logo": "/images/brands/hp.png",
+    "aliases": ["Hewlett-Packard", "HP Inc."],
+    "skuPrefixes": ["HP-"],
+    "featured": false,
+    "order": 20
+  },
+  {
+    "name": "Lenovo",
+    "slug": "lenovo",
+    "logo": "/images/brands/lenovo.png",
+    "aliases": ["LENOVO", "ThinkPad", "Legion"],
+    "skuPrefixes": ["LEN-"],
+    "featured": false,
+    "order": 21
+  },
+  {
+    "name": "TP-Link",
+    "slug": "tp-link",
+    "logo": "/images/brands/tp-link.png",
+    "aliases": ["TP-LINK", "TPLink"],
+    "skuPrefixes": ["TPL-"],
+    "featured": false,
+    "order": 22
+  },
+  {
+    "name": "Hikvision",
+    "slug": "hikvision",
+    "logo": "/images/brands/hikvision.png",
+    "aliases": ["HIKVISION"],
+    "skuPrefixes": ["HIK-"],
+    "featured": false,
+    "order": 23
+  },
+  {
+    "name": "Canon",
+    "slug": "canon",
+    "logo": "/images/brands/canon.png",
+    "aliases": ["CANON"],
+    "skuPrefixes": ["CAN-"],
+    "featured": false,
+    "order": 24
+  },
+  {
+    "name": "Sony",
+    "slug": "sony",
+    "logo": "/images/brands/sony.png",
+    "aliases": ["SONY"],
+    "skuPrefixes": ["SNY-"],
+    "featured": false,
+    "order": 25
+  },
+  {
+    "name": "Microsoft",
+    "slug": "microsoft",
+    "logo": "/images/brands/microsoft.png",
+    "aliases": ["MICROSOFT", "Surface"],
+    "skuPrefixes": ["MS-"],
+    "featured": false,
+    "order": 26
+  },
+  {
+    "name": "Razer",
+    "slug": "razer",
+    "logo": "/images/brands/razer.png",
+    "aliases": ["RAZER"],
+    "skuPrefixes": ["RZR-"],
+    "featured": false,
+    "order": 27
+  },
+  {
+    "name": "Seagate",
+    "slug": "seagate",
+    "logo": "/images/brands/seagate.png",
+    "aliases": ["SEAGATE", "Seagate Technology"],
+    "skuPrefixes": ["SGT-", "ST-"],
+    "featured": false,
+    "order": 28
+  },
+  {
+    "name": "Crucial",
+    "slug": "crucial",
+    "logo": "/images/brands/crucial.png",
+    "aliases": ["CRUCIAL", "Micron"],
+    "skuPrefixes": ["CRU-", "CT-"],
+    "featured": false,
+    "order": 29
+  },
+  {
+    "name": "Cooler Master",
+    "slug": "cooler-master",
+    "logo": "/images/brands/cooler-master.png",
+    "aliases": ["COOLER MASTER", "CoolerMaster"],
+    "skuPrefixes": ["CM-"],
+    "featured": false,
+    "order": 30
+  },
+  {
+    "name": "Anker",
+    "slug": "anker",
+    "logo": "/images/brands/anker.png",
+    "aliases": ["ANKER", "Soundcore"],
+    "skuPrefixes": ["ANK-"],
+    "featured": false,
+    "order": 31
   }
 ]

@@ -34,6 +34,7 @@ export function SafeProductImage({
   const trimmedSrc = src.trim();
   const isUnoptimized =
     trimmedSrc.startsWith("/api/cms/media/") ||
+    trimmedSrc.startsWith("/images/catalog/") ||
     trimmedSrc.startsWith("data:");
 
   return (
