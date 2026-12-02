@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-12-02] - 210-Product Real WebP Catalog, Expanded Brands & Unoptimized Catalog Assets
+### Changed
+- `data/brands.json`: Added 14 category-specific brands (`Apple`, `Dell`, `HP`, `Lenovo`, `TP-Link`, `Hikvision`, `Canon`, `Sony`, `Microsoft`, `Razer`, `Seagate`, `Crucial`, `Cooler Master`, `Anker`) alongside the 17 core PC component brands (`31` total).
+- `components/catalog/SafeProductImage.tsx`: Marked `/images/catalog/` assets `unoptimized` so local and Cloudflare Workers static `.webp` product images serve directly without `/_next/image` errors.
+- `public/images/catalog/`: Added real `.webp` product photographs across all 33 catalog categories and populated the Custom CMS store with 210 products (each with 5+ photos, pricing, SKUs, and normalized specs).
+- Updated `docs/CHANGELOG.md`.
+
 ## [2026-12-02] - Multi-Image Product Gallery & Fullscreen Lightbox
 ### Added
 - `components/catalog/ProductImageGallery.tsx`: Client gallery component displaying the primary image stage, overlaid previous/next navigation arrows, an image counter pill, clickable thumbnail strip below the main image, and a fullscreen keyboard-accessible lightbox modal (`Escape`, `ArrowLeft`, `ArrowRight`, and focus restoration).
