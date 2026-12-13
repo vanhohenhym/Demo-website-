@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-12-14] - Homepage Hero Video Banner (`hero-gaming-setup.webm`)
+### Added
+- `public/videos/hero-gaming-setup.webm`: Added 1.94 MB looping gaming desktop setup WebM video asset for the homepage hero section.
+### Changed
+- `components/home/HeroSection.tsx`: Replaced the left 5-slide hero carousel with an autoplay muted looping `<video>` banner (no visible playback controls, `prefers-reduced-motion` pause fallback) overlaid with a dark left-to-right gradient scrim, `"Build Your Next-Gen Custom Gaming Rig"` headline, subtitle, and `"Build Your PC"` CTA while preserving the two right-hand promo cards.
+- Updated `docs/COMPONENTS.md` and `docs/CHANGELOG.md`.
+
 ## [2026-12-02] - PC Builder & Compare Relative Image Thumbnail Fix
 ### Changed
 - `components/pc-builder/BuilderSlotRow.tsx`, `components/compare/CompareBar.tsx`, `components/compare/CompareTable.tsx`: Removed stale local `isRenderableImageUrl()` duplicates that rejected relative `/api/cms/media/` and `/images/catalog/` paths, switched all three to `<SafeProductImage />` (direct unoptimized rendering on Cloudflare Workers + SVG fallback), and upgraded PC Builder slot thumbnails to clickable `64×64` product links.
