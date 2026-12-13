@@ -43,14 +43,14 @@ export function BuilderSlotRow({
   const quantity = evaluation?.quantity ?? 1;
 
   return (
-    <div className="p-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between hover:bg-gray-50/60 transition-colors">
+    <div className="p-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between hover:bg-brand-grayBg/60 transition-colors">
       {/* Left: Slot identity + selected product */}
       <div className="flex items-start sm:items-center gap-3 min-w-0 flex-1">
         {product ? (
           <Link
             href={`/product/${product.slug}`}
             aria-label={`View ${product.name}`}
-            className="relative h-16 w-16 rounded-control border border-brand-border bg-white flex items-center justify-center flex-shrink-0 overflow-hidden hover:border-brand-blue transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
+            className="relative h-16 w-16 rounded-control border border-brand-border bg-brand-grayBg flex items-center justify-center flex-shrink-0 overflow-hidden hover:border-brand-blue transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
           >
             <SafeProductImage
               src={primaryImage?.url}
@@ -63,8 +63,8 @@ export function BuilderSlotRow({
             />
           </Link>
         ) : (
-          <div className="relative h-16 w-16 rounded-control border border-brand-border bg-gray-50 flex items-center justify-center flex-shrink-0 overflow-hidden">
-            <span className="text-[10px] font-bold text-gray-400 uppercase">
+          <div className="relative h-16 w-16 rounded-control border border-brand-border bg-brand-grayBg flex items-center justify-center flex-shrink-0 overflow-hidden">
+            <span className="text-[10px] font-bold text-brand-textMuted uppercase">
               {slotDef.id.slice(0, 4)}
             </span>
           </div>
@@ -195,7 +195,7 @@ export function BuilderSlotRow({
           <Link
             href={chooseHref}
             aria-label={`Choose ${slotDef.label}`}
-            className="inline-flex items-center gap-1.5 bg-brand-blue hover:bg-brand-blueDark text-white text-xs font-semibold px-4 py-2 rounded-control transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
+            className="inline-flex items-center gap-1.5 bg-brand-orange hover:bg-brand-orangeHover text-white text-xs font-semibold px-4 py-2 rounded-control transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
           >
             <PlusCircle className="h-3.5 w-3.5" aria-hidden="true" />
             <span>Choose</span>

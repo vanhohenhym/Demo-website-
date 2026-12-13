@@ -15,20 +15,20 @@ export interface MegaDealSectionProps {
 
 function MegaDealRibbonBanner() {
   return (
-    <div className="mb-4 rounded-2xl bg-[#2c1419] p-1 shadow-sm ring-1 ring-amber-300/35 md:rounded-full">
-      <div className="relative overflow-hidden rounded-xl border border-dashed border-amber-300/75 bg-gradient-to-r from-brand-megaRibbonFrom via-brand-megaRibbonMid to-brand-megaRibbonFrom px-4 py-3 text-white sm:px-7 sm:py-3.5 md:rounded-full">
-        {/* Subtle center warm radial spotlight */}
+    <div className="mb-4 rounded-2xl bg-brand-navydark p-1 shadow-sm ring-1 ring-blue-300/35 md:rounded-full">
+      <div className="relative overflow-hidden rounded-xl border border-dashed border-blue-200/60 bg-gradient-to-r from-brand-navy via-brand-blue to-brand-navy px-4 py-3 text-white sm:px-7 sm:py-3.5 md:rounded-full">
+        {/* Subtle center primary-blue radial spotlight */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-1/4 -top-6 h-24 rounded-full bg-amber-300/20 blur-xl"
+          className="pointer-events-none absolute inset-x-1/4 -top-6 h-24 rounded-full bg-blue-300/20 blur-xl"
         />
 
         <div className="relative z-10 flex flex-col items-center justify-between gap-3 md:flex-row md:gap-4">
-          {/* Left Navy Ornamental Discount Pill */}
-          <div className="inline-flex items-center justify-center rounded-full border border-amber-300/80 bg-[#0b2047] px-4 py-1.5 text-center shadow-md sm:px-5">
+          {/* Left Deep Royal-Blue Discount Pill */}
+          <div className="inline-flex items-center justify-center rounded-full border border-brand-orange/80 bg-brand-navydark px-4 py-1.5 text-center shadow-md sm:px-5">
             <span className="text-xs font-extrabold tracking-tight text-white tabular-nums sm:text-sm">
               Up to{" "}
-              <span className="text-amber-300">30,000৳</span>{" "}
+              <span className="text-brand-orange">30,000৳</span>{" "}
               OFF
             </span>
           </div>
@@ -36,12 +36,12 @@ function MegaDealRibbonBanner() {
           {/* Center 11.11 Emblem + Lightning Bolt + Festival Title */}
           <div className="flex flex-wrap items-center justify-center gap-3 text-center">
             <div className="relative inline-flex items-center gap-1.5">
-              <span className="text-2xl font-black leading-none tracking-tight text-white drop-shadow-[0_2px_0_rgba(104,22,4,0.95)] tabular-nums sm:text-3xl">
+              <span className="text-2xl font-black leading-none tracking-tight text-white drop-shadow-sm tabular-nums sm:text-3xl">
                 11.11
               </span>
               <svg
                 viewBox="0 0 20 24"
-                className="h-5 w-4 flex-shrink-0 text-amber-300 drop-shadow-sm sm:h-6 sm:w-5"
+                className="h-5 w-4 flex-shrink-0 text-brand-orange drop-shadow-sm sm:h-6 sm:w-5"
                 fill="currentColor"
                 aria-hidden="true"
                 focusable="false"
@@ -52,31 +52,31 @@ function MegaDealRibbonBanner() {
 
             <span
               aria-hidden="true"
-              className="hidden h-7 w-px bg-amber-200/60 sm:inline-block"
+              className="hidden h-7 w-px bg-blue-200/45 sm:inline-block"
             />
 
             <div className="text-center sm:text-left">
-              <span className="block text-sm font-extrabold leading-tight tracking-tight text-amber-50 sm:text-base">
+              <span className="block text-sm font-extrabold leading-tight tracking-tight text-white sm:text-base">
                 Mega Savings Festival
               </span>
-              <span className="block text-[11px] font-medium text-amber-100/90">
+              <span className="block text-[11px] font-medium text-blue-100">
                 Genuine Tech &amp; Official Warranty
               </span>
             </div>
           </div>
 
-          {/* Right Navy Ornamental Delivery Pill */}
-          <div className="inline-flex items-center justify-center gap-1.5 rounded-full border border-amber-300/80 bg-[#0b2047] px-4 py-1.5 text-center shadow-md sm:px-5">
+          {/* Right Deep Royal-Blue Delivery Pill */}
+          <div className="inline-flex items-center justify-center gap-1.5 rounded-full border border-blue-300/60 bg-brand-navydark px-4 py-1.5 text-center shadow-md sm:px-5">
             <span className="text-xs font-bold text-white sm:text-sm">
               Free Delivery
             </span>
             <span
               aria-hidden="true"
-              className="text-amber-300/80"
+              className="text-blue-300/80"
             >
               ·
             </span>
-            <span className="text-xs font-extrabold text-amber-300 tabular-nums sm:text-sm">
+            <span className="text-xs font-extrabold text-brand-orange tabular-nums sm:text-sm">
               64 Districts
             </span>
           </div>
@@ -136,7 +136,7 @@ export function MegaDealSection({
         <div className="mt-5">
           <Link
             href={showAllHref}
-            className="inline-flex w-full items-center justify-center rounded-control bg-brand-blue px-5 py-2.5 text-xs font-semibold text-white shadow-sm transition-colors hover:bg-brand-blueDark sm:text-sm"
+            className="inline-flex w-full items-center justify-center rounded-control bg-brand-orange px-5 py-2.5 text-xs font-semibold text-white shadow-sm transition-colors hover:bg-brand-orangeHover sm:text-sm"
           >
             {showAllLabel}
           </Link>

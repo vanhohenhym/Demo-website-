@@ -21,18 +21,12 @@ Build a complete, production-ready, CMS-agnostic computer and electronics e-comm
 ## 3. Design Tokens & Visual Reference (Star Tech Inspired)
 Visual and catalog demo reference: [Star Tech Bangladesh](https://www.startech.com.bd/) (used for visual layout structure, category hierarchy, and token inspiration alongside uploaded section mockups; implemented in `tailwind.config.ts`):
 
-### Colors (`theme.extend.colors.brand`)
-- **Header & Dock Navy**: `brand.navy` `#081621`, `brand.navydark` `#050d14`
-- **Primary Brand Orange/Red**: `brand.orange` `#ef4a23`, `brand.orangeHover` `#d93c16`
-- **Primary Blue & Accent Blues**: `brand.blue` `#3749bb`, `brand.blueDark` `#244b7d`, `brand.blueDeep` `#00237e`, `brand.sky` `#0ea5e9`
-- **Warm Highlight Ambers**: `brand.amber` `#f59e0b`, `brand.amberWarm` `#fb923c`
-- **Hero Expo & Promo Gradients**: `brand.expoDeep` `#0c1258`, `brand.expoMid` `#181f7a`, `brand.promoBlueFrom` `#0044b3`, `brand.promoBlueTo` `#002060`, `brand.promoRedFrom` `#f05118`, `brand.promoRedTo` `#c81e1e`
-- **Store Locator Banner**: `brand.storeCyan` `#00b4db`, `brand.storeBlue` `#0d52bd`, `brand.storeNavy` `#002077`, `brand.storeGold` `#f5a623`, `brand.storeGoldHover` `#e09316`
-- **Flash Sale & Product Badges**: `brand.badgePurple` `#6e2594`, `brand.flashBg` `#eef0ff`, `brand.flashBgEnd` `#e6eaff`, `brand.flashPosterBlueFrom` `#061b44`, `brand.flashPosterBlueTo` `#0b3582`, `brand.flashPosterOrangeFrom` `#c62808`, `brand.flashPosterOrangeTo` `#f26419`
-- **Mega Deal Countdown & Ribbon**: `brand.countdownRed` `#c8232c`, `brand.megaRibbonFrom` `#8c2b06`, `brand.megaRibbonMid` `#d95b12`
-- **Surfaces & Borders**: `brand.grayBg` `#f2f4f8`, `brand.card` `#ffffff`, `brand.border` `#e5e7eb`
-- **Text**: `brand.textMain` `#111827`, `brand.textMuted` `#6b7280`
-- **Semantic Badges**: Emerald (`#10b981` / Tailwind emerald scale) for In Stock & Healthy, Amber for Warning, Rose/Red (`#ef4a23`) for Critical & Sale tags
+### Colors (`theme.extend.colors.brand` — 60/30/10 Storefront System)
+- **60% Primary Blue**: `brand.blue` `#2563EB`, `brand.blueDark` `#1D4ED8`, `brand.blueDeep` / `brand.navy` `#1E3A8A`, `brand.navydark` `#172554` (header bar, deep royal footer & mobile drawer, active nav pills, section headers, links, secondary actions)
+- **30% Light Gray & Neutral Surfaces**: `brand.grayBg` `#F8FAFC`, `brand.card` `#FFFFFF`, `brand.border` `#E2E8F0`, `brand.textMain` `#0F172A`, `brand.textMuted` `#475569`, `brand.flashBg` `#F8FAFC`, `brand.flashBgEnd` `#EFF6FF` (page canvas, product image stages, card containers, spec table stripes)
+- **10% Tech Orange Accent**: `brand.orange` `#F97316`, `brand.orangeHover` `#EA580C`, `brand.badgePurple` `#F97316` (unified Save/discount badges), `brand.countdownRed` `#F97316`, `brand.storeGold` `#F97316`, `brand.storeGoldHover` `#EA580C` (primary CTAs, discount badges, sale prices, countdown digits, active gallery thumbnails)
+- **Banner & Promo Gradients**: `brand.promoBlueFrom` `#2563EB` → `brand.promoBlueTo` `#1E3A8A`, `brand.promoRedFrom` `#F97316` → `brand.promoRedTo` `#EA580C`, `brand.storeCyan` `#2563EB` / `brand.storeBlue` `#1D4ED8` / `brand.storeNavy` `#1E3A8A`, `brand.flashPosterBlueFrom` `#1E3A8A` → `brand.flashPosterBlueTo` `#2563EB`, `brand.flashPosterOrangeFrom` `#EA580C` → `brand.flashPosterOrangeTo` `#F97316`, `brand.megaRibbonFrom` `#1E3A8A` → `brand.megaRibbonMid` `#2563EB`
+- **Semantic Status Badges**: Emerald (`In Stock` & `Compatible`), Amber (`Pre-Order`, `Warning`, `Unverified`), Rose/Red (`Out of Stock` & `Incompatible`)
 
 ### Typography (`theme.extend.fontFamily`)
 - `fontFamily.sans`: `var(--font-sans), "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif`

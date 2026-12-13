@@ -31,7 +31,7 @@ const ABOUT_LINK_COLUMNS: readonly (readonly FooterLinkItem[])[] = [
 
 export function Footer() {
   return (
-    <footer className="mt-14 w-full border-t border-white/10 bg-brand-navy text-xs text-gray-300">
+    <footer className="mt-14 w-full border-t border-white/10 bg-brand-navy text-xs text-blue-100">
       <div className="mx-auto max-w-site px-4 pb-8 pt-12">
         {/* Top 3-Zone Grid: SUPPORT | ABOUT US (3-col) | STAY CONNECTED */}
         <div className="grid grid-cols-1 gap-10 pb-10 lg:grid-cols-12">
@@ -43,7 +43,7 @@ export function Footer() {
             <div className="space-y-3.5">
               <a
                 href="tel:16793"
-                className="flex items-center gap-4 rounded-full border border-white/15 px-5 py-3 transition-colors hover:border-brand-orange/70"
+                className="flex items-center gap-4 rounded-full border border-white/15 bg-brand-navydark/60 px-5 py-3 transition-colors hover:border-brand-orange/80 hover:bg-brand-navydark"
               >
                 <Phone
                   className="h-5 w-5 flex-shrink-0 text-white"
@@ -55,7 +55,7 @@ export function Footer() {
                   className="h-7 w-px flex-shrink-0 bg-white/15"
                 />
                 <span className="flex flex-col leading-tight">
-                  <span className="text-[11px] text-gray-400">9 AM - 8 PM</span>
+                  <span className="text-[11px] text-blue-200">9 AM - 8 PM</span>
                   <span className="mt-0.5 text-base font-bold text-brand-orange tabular-nums">
                     16793
                   </span>
@@ -64,7 +64,7 @@ export function Footer() {
 
               <Link
                 href="/contact"
-                className="flex items-center gap-4 rounded-full border border-white/15 px-5 py-3 transition-colors hover:border-brand-orange/70"
+                className="flex items-center gap-4 rounded-full border border-white/15 bg-brand-navydark/60 px-5 py-3 transition-colors hover:border-brand-orange/80 hover:bg-brand-navydark"
               >
                 <MapPin
                   className="h-5 w-5 flex-shrink-0 text-white"
@@ -76,7 +76,7 @@ export function Footer() {
                   className="h-7 w-px flex-shrink-0 bg-white/15"
                 />
                 <span className="flex flex-col leading-tight">
-                  <span className="text-[11px] text-gray-400">Store Locator</span>
+                  <span className="text-[11px] text-blue-200">Store Locator</span>
                   <span className="mt-0.5 text-base font-bold text-brand-orange">
                     Find Our Stores
                   </span>
@@ -100,7 +100,7 @@ export function Footer() {
                     <li key={item.label}>
                       <Link
                         href={item.href}
-                        className="text-[13px] text-gray-300 underline-offset-2 transition-colors hover:text-brand-orange hover:underline"
+                        className="text-[13px] text-blue-100 underline-offset-2 transition-colors hover:text-brand-orange hover:underline"
                       >
                         {item.label}
                       </Link>
@@ -120,11 +120,11 @@ export function Footer() {
               <p className="text-[13px] font-semibold text-white">
                 Star Tech Ltd
               </p>
-              <p className="text-[13px] text-gray-400">
+              <p className="text-[13px] text-blue-200">
                 Head Office: 28 Kazi Nazrul Islam Ave, Navana Zohura Square, Dhaka 1000
               </p>
               <div className="pt-0.5">
-                <p className="text-[12px] text-gray-300">Email:</p>
+                <p className="text-[12px] text-blue-100">Email:</p>
                 <a
                   href="mailto:webteam@startechbd.com"
                   className="text-[13px] text-brand-orange underline-offset-2 hover:underline"
@@ -140,7 +140,7 @@ export function Footer() {
         <div className="flex flex-col items-center justify-between gap-4 border-y border-white/10 py-5 md:flex-row">
           {/* App Download Badges */}
           <div className="flex flex-wrap items-center justify-center gap-3 md:justify-start">
-            <span className="text-xs text-gray-300">
+            <span className="text-xs text-blue-100">
               Experience Star Tech App on your mobile:
             </span>
 
@@ -148,7 +148,7 @@ export function Footer() {
               href="https://play.google.com/store"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 rounded-md border border-white/25 bg-white/[0.03] px-3 py-1.5 text-white transition-colors hover:border-brand-orange hover:bg-white/[0.06]"
+              className="inline-flex items-center gap-2.5 rounded-md border border-white/20 bg-brand-navydark/70 px-3 py-1.5 text-white transition-colors hover:border-brand-orange hover:bg-brand-navydark"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -158,12 +158,12 @@ export function Footer() {
                 focusable="false"
               >
                 <path d="M4 3.5l11.2 8.5L4 20.5V3.5z" fill="#38bdf8" />
-                <path d="M15.2 12l4.8 3.6-12.5 5.4 7.7-9z" fill="#ef4a23" />
+                <path d="M15.2 12l4.8 3.6-12.5 5.4 7.7-9z" fill="#f97316" />
                 <path d="M15.2 12l4.8-3.6-12.5-5.4 7.7 9z" fill="#22c55e" />
                 <path d="M15.2 12l4.8-3.6v7.2L15.2 12z" fill="#f59e0b" />
               </svg>
               <span className="flex flex-col text-left leading-none">
-                <span className="text-[9px] text-gray-300">Download on</span>
+                <span className="text-[9px] text-blue-200">Download on</span>
                 <span className="mt-0.5 text-xs font-semibold text-white">
                   Google Play
                 </span>
@@ -174,7 +174,7 @@ export function Footer() {
               href="https://www.apple.com/app-store/"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 rounded-md border border-white/25 bg-white/[0.03] px-3 py-1.5 text-white transition-colors hover:border-brand-orange hover:bg-white/[0.06]"
+              className="inline-flex items-center gap-2.5 rounded-md border border-white/20 bg-brand-navydark/70 px-3 py-1.5 text-white transition-colors hover:border-brand-orange hover:bg-brand-navydark"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -193,7 +193,7 @@ export function Footer() {
                 <path d="M7.5 13.5h9" />
               </svg>
               <span className="flex flex-col text-left leading-none">
-                <span className="text-[9px] text-gray-300">Download on</span>
+                <span className="text-[9px] text-blue-200">Download on</span>
                 <span className="mt-0.5 text-xs font-semibold text-white">
                   App Store
                 </span>
@@ -208,7 +208,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Star Tech on WhatsApp"
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-brand-orange"
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-navydark/80 text-white transition-colors hover:bg-brand-orange"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -226,7 +226,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Star Tech on Facebook"
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-brand-orange"
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-navydark/80 text-white transition-colors hover:bg-brand-orange"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -244,7 +244,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Star Tech on YouTube"
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-brand-orange"
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-navydark/80 text-white transition-colors hover:bg-brand-orange"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -262,7 +262,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Star Tech on Instagram"
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-brand-orange"
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-navydark/80 text-white transition-colors hover:bg-brand-orange"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -284,16 +284,18 @@ export function Footer() {
         </div>
 
         {/* Bottom Copyright Row */}
-        <div className="flex flex-col items-center justify-between gap-2 pt-5 text-[11px] text-gray-400 sm:flex-row">
+      </div>
+      <div className="w-full bg-brand-navydark border-t border-white/10">
+        <div className="mx-auto max-w-site px-4 flex flex-col items-center justify-between gap-2 py-4 text-[11px] text-blue-200 sm:flex-row">
           <p>&copy; 2026 Star Tech Ltd | All rights reserved</p>
           <div className="flex items-center gap-4">
             <Link
               href="/admin"
-              className="text-[11px] text-gray-300 underline-offset-2 transition-colors hover:text-brand-orange hover:underline"
+              className="text-[11px] text-blue-100 underline-offset-2 transition-colors hover:text-brand-orange hover:underline"
             >
               CMS Admin
             </Link>
-            <CookieSettingsButton className="text-[11px] text-gray-300 underline-offset-2 transition-colors hover:text-brand-orange hover:underline" />
+            <CookieSettingsButton className="text-[11px] text-blue-100 underline-offset-2 transition-colors hover:text-brand-orange hover:underline" />
             <p>Powered By: Star Tech</p>
           </div>
         </div>

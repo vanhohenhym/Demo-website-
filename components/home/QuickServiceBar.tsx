@@ -65,13 +65,13 @@ export function QuickServiceBar({ items = DEFAULT_ITEMS }: QuickServiceBarProps)
         <Link
           key={item.id}
           href={item.href}
-          className="bg-white rounded-card px-5 py-4 shadow-card border border-brand-border/70 hover:shadow-cardHover hover:border-brand-orange/35 transition-all flex items-center gap-4 group"
+          className="bg-white rounded-card px-5 py-4 shadow-card border border-brand-border hover:shadow-cardHover hover:border-brand-blue/40 transition-all flex items-center gap-4 group"
         >
-          <span className="h-11 w-11 rounded-full bg-brand-orange group-hover:bg-brand-orangeHover text-white flex items-center justify-center flex-shrink-0 shadow-sm transition-colors">
+          <span className="h-11 w-11 rounded-full bg-brand-blue group-hover:bg-brand-orange text-white flex items-center justify-center flex-shrink-0 shadow-sm transition-colors">
             {renderServiceIcon(item.icon)}
           </span>
           <div className="min-w-0">
-            <div className="text-[15px] font-bold text-brand-textMain group-hover:text-brand-orange transition-colors leading-snug truncate">
+            <div className="text-[15px] font-bold text-brand-textMain group-hover:text-brand-blue transition-colors leading-snug truncate">
               {item.title}
             </div>
             <div className="text-xs text-brand-textMuted mt-0.5 leading-snug truncate">

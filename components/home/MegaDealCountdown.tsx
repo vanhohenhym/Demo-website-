@@ -93,14 +93,14 @@ export function MegaDealCountdown({
               className="inline-flex items-center gap-1"
             >
               <span className="inline-flex items-center gap-0.5 tabular-nums">
-                <span className="inline-flex min-w-[20px] items-center justify-center rounded bg-brand-countdownRed px-1.5 py-0.5 text-xs font-bold leading-none text-white shadow-sm sm:min-w-[22px] sm:text-sm">
+                <span className="inline-flex min-w-[20px] items-center justify-center rounded bg-brand-orange px-1.5 py-0.5 text-xs font-bold leading-none text-white shadow-sm sm:min-w-[22px] sm:text-sm">
                   {tens}
                 </span>
-                <span className="inline-flex min-w-[20px] items-center justify-center rounded bg-brand-countdownRed px-1.5 py-0.5 text-xs font-bold leading-none text-white shadow-sm sm:min-w-[22px] sm:text-sm">
+                <span className="inline-flex min-w-[20px] items-center justify-center rounded bg-brand-orange px-1.5 py-0.5 text-xs font-bold leading-none text-white shadow-sm sm:min-w-[22px] sm:text-sm">
                   {ones}
                 </span>
               </span>
-              <span className="text-[11px] font-medium text-slate-700">
+              <span className="text-[11px] font-medium text-brand-textMuted">
                 {unitLabel}
               </span>
             </span>

@@ -67,7 +67,7 @@ export function SortSelector({ basePath, query }: SortSelectorProps) {
           name="limit"
           value={String(currentLimit)}
           onChange={handleLimitChange}
-          className="rounded-control border border-gray-300 bg-white px-2.5 py-1.5 text-xs text-brand-textMain tabular-nums focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
+          className="rounded-control border border-brand-border bg-white px-2.5 py-1.5 text-xs text-brand-textMain tabular-nums focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
         >
           {ALLOWED_LIMITS.map((limitVal) => (
             <option key={limitVal} value={String(limitVal)}>
@@ -86,7 +86,7 @@ export function SortSelector({ basePath, query }: SortSelectorProps) {
           name="sort"
           value={currentSort}
           onChange={handleSortChange}
-          className="rounded-control border border-gray-300 bg-white px-2.5 py-1.5 text-xs text-brand-textMain focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
+          className="rounded-control border border-brand-border bg-white px-2.5 py-1.5 text-xs text-brand-textMain focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
         >
           {SORT_OPTIONS.map((opt) => (
             <option key={opt.value || "default"} value={opt.value}>

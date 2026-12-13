@@ -3,7 +3,7 @@ import { clsx } from "clsx";
 import { twMerge } from "tailwind-merge";
 
 export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: "primary" | "secondary" | "outline" | "ghost" | "danger";
+  variant?: "primary" | "secondary" | "sale" | "outline" | "ghost" | "danger";
   size?: "sm" | "md" | "lg";
 }
 
@@ -21,8 +21,9 @@ export function Button({
   const variants = {
     primary: "bg-brand-blue hover:bg-brand-blueDark text-white",
     secondary: "bg-brand-orange hover:bg-brand-orangeHover text-white",
-    outline: "border border-gray-300 text-brand-textMain hover:bg-gray-100",
-    ghost: "text-brand-textMain hover:bg-gray-100",
+    sale: "bg-brand-orange hover:bg-brand-orangeHover text-white",
+    outline: "border border-brand-border text-brand-textMain hover:bg-brand-grayBg hover:border-brand-blue/40 hover:text-brand-blue",
+    ghost: "text-brand-textMain hover:bg-brand-grayBg hover:text-brand-blue",
     danger: "bg-red-600 hover:bg-red-700 text-white",
   };
 

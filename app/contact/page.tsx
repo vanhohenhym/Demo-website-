@@ -64,7 +64,7 @@ export default function ContactPage() {
     <div className="space-y-6">
       <Breadcrumbs items={[{ label: "Contact Us" }]} />
 
-      <div className="bg-white p-6 rounded-lg border border-gray-200">
+      <div className="bg-white p-6 rounded-lg border border-brand-border shadow-card">
         {/* Exactly ONE h1 */}
         <h1 className="text-2xl font-bold text-brand-textMain">Contact Us</h1>
         <p className="text-xs text-brand-textMuted mt-1">
@@ -75,8 +75,8 @@ export default function ContactPage() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {/* Contact Information Cards */}
         <div className="space-y-4">
-          <div className="bg-white p-5 rounded-lg border border-gray-200 text-xs space-y-2">
-            <div className="h-9 w-9 rounded-full bg-orange-100 text-brand-orange flex items-center justify-center">
+          <div className="bg-white p-5 rounded-lg border border-brand-border shadow-card text-xs space-y-2">
+            <div className="h-9 w-9 rounded-full bg-brand-orange/10 text-brand-orange flex items-center justify-center">
               <Phone className="h-4 w-4" aria-hidden="true" />
             </div>
             <h2 className="font-bold text-sm text-brand-textMain">Call Center</h2>
@@ -84,8 +84,8 @@ export default function ContactPage() {
             <p className="text-brand-textMuted">Hotline: +880 9678002003</p>
           </div>
 
-          <div className="bg-white p-5 rounded-lg border border-gray-200 text-xs space-y-2">
-            <div className="h-9 w-9 rounded-full bg-blue-100 text-brand-blue flex items-center justify-center">
+          <div className="bg-white p-5 rounded-lg border border-brand-border shadow-card text-xs space-y-2">
+            <div className="h-9 w-9 rounded-full bg-brand-blue/10 text-brand-blue flex items-center justify-center">
               <Mail className="h-4 w-4" aria-hidden="true" />
             </div>
             <h2 className="font-bold text-sm text-brand-textMain">Email Support</h2>
@@ -93,8 +93,8 @@ export default function ContactPage() {
             <p className="text-brand-textMuted">Response time: within 24 hours</p>
           </div>
 
-          <div className="bg-white p-5 rounded-lg border border-gray-200 text-xs space-y-2">
-            <div className="h-9 w-9 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center">
+          <div className="bg-white p-5 rounded-lg border border-brand-border shadow-card text-xs space-y-2">
+            <div className="h-9 w-9 rounded-full bg-brand-navy/10 text-brand-navy flex items-center justify-center">
               <MapPin className="h-4 w-4" aria-hidden="true" />
             </div>
             <h2 className="font-bold text-sm text-brand-textMain">Corporate Office</h2>
@@ -111,9 +111,9 @@ export default function ContactPage() {
       {/* Our Branch Locations Directory */}
       <section
         aria-labelledby="branch-locations-heading"
-        className="bg-white p-6 rounded-lg border border-gray-200 space-y-4"
+        className="bg-white p-6 rounded-lg border border-brand-border shadow-card space-y-4"
       >
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-gray-200 pb-3">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-brand-border pb-3">
           <div>
             <h2
               id="branch-locations-heading"

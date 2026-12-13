@@ -66,11 +66,11 @@ function ProductGalleryFallback({
           cx="90"
           cy="65"
           r="20"
-          fill="#1e3a8a"
-          stroke="#38bdf8"
+          fill="#1E3A8A"
+          stroke="#2563EB"
           strokeWidth="2"
         />
-        <circle cx="90" cy="65" r="7" fill="#ef4a23" />
+        <circle cx="90" cy="65" r="7" fill="#F97316" />
       </svg>
       <span
         className={`mt-2 rounded bg-white px-2.5 py-0.5 font-bold tracking-wider text-slate-600 shadow-sm ring-1 ring-slate-200 ${
@@ -158,7 +158,7 @@ export function ProductImageGallery({
     <div className="space-y-2.5">
       {/* Primary Image Stage */}
       <div
-        className={`group relative flex w-full items-center justify-center overflow-hidden rounded-card border border-brand-border/70 bg-white ${stageHeightClass}`}
+        className={`group relative flex w-full items-center justify-center overflow-hidden rounded-card border border-brand-border/70 bg-brand-grayBg ${stageHeightClass}`}
       >
         {activeImage ? (
           <button

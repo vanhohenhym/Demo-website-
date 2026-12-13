@@ -74,7 +74,7 @@ export function CompatibilitySummary({
       aria-labelledby={`${baseId}-heading`}
       className="bg-white rounded-lg border border-brand-border shadow-card overflow-hidden"
     >
-      <div className="p-4 bg-gray-50 border-b border-brand-border flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div className="p-4 bg-brand-grayBg border-b border-brand-border flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
           <h2
             id={`${baseId}-heading`}
@@ -127,7 +127,7 @@ export function CompatibilitySummary({
           PSU, Case, Cooler, or Storage) to run compatibility checks.
         </div>
       ) : (
-        <ul className="divide-y divide-gray-100">
+        <ul className="divide-y divide-brand-border/60">
           {checks.map((check) => {
             const verifyId = `${baseId}-verify-${check.ruleId}`;
             const hasDetectedText = check.message

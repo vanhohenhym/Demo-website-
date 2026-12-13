@@ -15,7 +15,7 @@ export interface FlashSaleSectionProps {
 }
 
 function FestiveTrimBar({ variant }: { variant: "blue" | "orange" }) {
-  const accentColor = variant === "blue" ? "#38bdf8" : "#fde047";
+  const accentColor = variant === "blue" ? "#60A5FA" : "#FED7AA";
   return (
     <svg
       viewBox="0 0 240 10"
@@ -24,7 +24,7 @@ function FestiveTrimBar({ variant }: { variant: "blue" | "orange" }) {
       aria-hidden="true"
       focusable="false"
     >
-      <rect width="240" height="10" fill="#071226" fillOpacity="0.45" />
+      <rect width="240" height="10" fill="#1E3A8A" fillOpacity="0.45" />
       <g fill={accentColor} fillOpacity="0.9">
         <polygon points="8,5 12,2 16,5 12,8" />
         <polygon points="32,5 36,2 40,5 36,8" />
@@ -37,7 +37,7 @@ function FestiveTrimBar({ variant }: { variant: "blue" | "orange" }) {
         <polygon points="200,5 204,2 208,5 204,8" />
         <polygon points="224,5 228,2 232,5 228,8" />
       </g>
-      <g fill="#ef4a23">
+      <g fill="#F97316">
         <circle cx="24" cy="5" r="1.8" />
         <circle cx="48" cy="5" r="1.8" />
         <circle cx="72" cy="5" r="1.8" />
@@ -67,12 +67,12 @@ function FlashSalePosterCard({
 }) {
   const isBlue = variant === "blue";
   const surfaceGradient = isBlue
-    ? "bg-gradient-to-b from-brand-flashPosterBlueFrom via-[#0a2a6b] to-brand-flashPosterBlueTo"
-    : "bg-gradient-to-b from-brand-flashPosterOrangeFrom via-brand-orange to-brand-flashPosterOrangeTo";
+    ? "bg-gradient-to-b from-brand-navy via-brand-blueDark to-brand-blue"
+    : "bg-gradient-to-b from-brand-orangeHover via-brand-orange to-brand-orange";
 
   const pillClasses = isBlue
-    ? "border-sky-400/60 bg-[#061533]/90 text-white"
-    : "border-amber-300/70 bg-[#081b3e]/95 text-white";
+    ? "border-blue-300/60 bg-brand-navydark/90 text-white"
+    : "border-orange-200/70 bg-brand-navy/95 text-white";
 
   return (
     <Link
@@ -88,7 +88,7 @@ function FlashSalePosterCard({
         <div
           aria-hidden="true"
           className={`pointer-events-none absolute inset-x-4 h-32 rounded-full blur-2xl ${
-            isBlue ? "top-6 bg-sky-400/25" : "bottom-4 bg-amber-300/35"
+            isBlue ? "top-6 bg-blue-400/25" : "bottom-4 bg-orange-200/30"
           }`}
         />
 
@@ -109,25 +109,25 @@ function FlashSalePosterCard({
                   width="88"
                   height="98"
                   rx="10"
-                  fill="#f8fafc"
-                  stroke="#cbd5e1"
+                  fill="#F8FAFC"
+                  stroke="#E2E8F0"
                   strokeWidth="2"
                 />
-                <rect x="56" y="20" width="68" height="44" rx="5" fill="#0f172a" />
-                <circle cx="90" cy="42" r="14" fill="#1e3a8a" stroke="#38bdf8" strokeWidth="2.5" />
-                <circle cx="90" cy="42" r="5" fill="#38bdf8" />
-                <rect x="64" y="72" width="52" height="10" rx="3" fill="#0f172a" />
-                <circle cx="76" cy="77" r="2.2" fill="#38bdf8" />
-                <circle cx="90" cy="77" r="2.2" fill="#f59e0b" />
-                <circle cx="104" cy="77" r="2.2" fill="#ef4a23" />
-                <rect x="118" y="28" width="12" height="6" rx="2" fill="#a3e635" />
-                <rect x="74" y="92" width="32" height="4" rx="2" fill="#94a3b8" />
+                <rect x="56" y="20" width="68" height="44" rx="5" fill="#0F172A" />
+                <circle cx="90" cy="42" r="14" fill="#1E3A8A" stroke="#60A5FA" strokeWidth="2.5" />
+                <circle cx="90" cy="42" r="5" fill="#60A5FA" />
+                <rect x="64" y="72" width="52" height="10" rx="3" fill="#0F172A" />
+                <circle cx="76" cy="77" r="2.2" fill="#60A5FA" />
+                <circle cx="90" cy="77" r="2.2" fill="#93C5FD" />
+                <circle cx="104" cy="77" r="2.2" fill="#F97316" />
+                <rect x="118" y="28" width="12" height="6" rx="2" fill="#F97316" />
+                <rect x="74" y="92" width="32" height="4" rx="2" fill="#94A3B8" />
               </g>
             </svg>
 
             {/* Campaign Emblem + Ornamental Headline Pill */}
             <div className="relative z-10 mt-3 w-full space-y-2">
-              <div className="inline-flex items-center gap-1.5 rounded-full bg-brand-navy/80 px-3 py-1 text-[11px] font-extrabold tracking-wide text-amber-300 ring-1 ring-white/20 tabular-nums">
+              <div className="inline-flex items-center gap-1.5 rounded-full bg-brand-navydark/85 px-3 py-1 text-[11px] font-extrabold tracking-wide text-orange-200 ring-1 ring-white/20 tabular-nums">
                 <span className="h-1.5 w-1.5 rounded-full bg-brand-orange" aria-hidden="true" />
                 <span>{posterBadge}</span>
               </div>
@@ -149,8 +149,8 @@ function FlashSalePosterCard({
           <>
             {/* Orange Variant (Image 4): Festive Badge + Dark Navy Ribbon Pill Top */}
             <div className="relative z-10 w-full space-y-2 pt-1">
-              <div className="inline-flex items-center gap-1.5 rounded-full bg-brand-navy/85 px-3 py-1 text-[11px] font-extrabold tracking-wide text-amber-300 ring-1 ring-amber-200/30 tabular-nums">
-                <span className="h-1.5 w-1.5 rounded-full bg-amber-400" aria-hidden="true" />
+              <div className="inline-flex items-center gap-1.5 rounded-full bg-brand-navy/90 px-3 py-1 text-[11px] font-extrabold tracking-wide text-orange-200 ring-1 ring-orange-200/30 tabular-nums">
+                <span className="h-1.5 w-1.5 rounded-full bg-brand-orange" aria-hidden="true" />
                 <span>{posterBadge}</span>
               </div>
 
@@ -176,28 +176,28 @@ function FlashSalePosterCard({
             >
               <g>
                 {/* Warm Studio Pedestal Blocks */}
-                <rect x="16" y="84" width="44" height="22" rx="4" fill="#ea580c" stroke="#fdba74" strokeWidth="1.2" />
-                <rect x="64" y="72" width="52" height="34" rx="4" fill="#f97316" stroke="#fde68a" strokeWidth="1.4" />
-                <rect x="120" y="80" width="44" height="26" rx="4" fill="#ea580c" stroke="#fdba74" strokeWidth="1.2" />
+                <rect x="16" y="84" width="44" height="22" rx="4" fill="#EA580C" stroke="#FDBA74" strokeWidth="1.2" />
+                <rect x="64" y="72" width="52" height="34" rx="4" fill="#F97316" stroke="#FED7AA" strokeWidth="1.4" />
+                <rect x="120" y="80" width="44" height="26" rx="4" fill="#EA580C" stroke="#FDBA74" strokeWidth="1.2" />
 
                 {/* Left Pedestal: Sleek Gaming Mouse */}
-                <rect x="28" y="46" width="20" height="36" rx="10" fill="#0f172a" stroke="#94a3b8" strokeWidth="1.5" />
-                <rect x="36.5" y="52" width="3" height="8" rx="1.5" fill="#f59e0b" />
+                <rect x="28" y="46" width="20" height="36" rx="10" fill="#0F172A" stroke="#94A3B8" strokeWidth="1.5" />
+                <rect x="36.5" y="52" width="3" height="8" rx="1.5" fill="#F97316" />
 
                 {/* Center Pedestal: Wide Gaming Display / Cooler Showcase */}
-                <rect x="58" y="18" width="64" height="44" rx="5" fill="#0f172a" stroke="#fbbf24" strokeWidth="1.8" />
-                <rect x="63" y="23" width="54" height="34" rx="2.5" fill="#1e293b" />
-                <circle cx="80" cy="40" r="9" fill="#0f172a" stroke="#fb923c" strokeWidth="2" />
-                <circle cx="80" cy="40" r="3" fill="#ef4a23" />
-                <circle cx="100" cy="40" r="9" fill="#0f172a" stroke="#38bdf8" strokeWidth="2" />
-                <circle cx="100" cy="40" r="3" fill="#38bdf8" />
+                <rect x="58" y="18" width="64" height="44" rx="5" fill="#0F172A" stroke="#FDBA74" strokeWidth="1.8" />
+                <rect x="63" y="23" width="54" height="34" rx="2.5" fill="#1E293B" />
+                <circle cx="80" cy="40" r="9" fill="#0F172A" stroke="#FB923C" strokeWidth="2" />
+                <circle cx="80" cy="40" r="3" fill="#F97316" />
+                <circle cx="100" cy="40" r="9" fill="#0F172A" stroke="#60A5FA" strokeWidth="2" />
+                <circle cx="100" cy="40" r="3" fill="#60A5FA" />
                 <rect x="85" y="62" width="10" height="8" fill="#475569" />
-                <rect x="75" y="69" width="30" height="3" rx="1.5" fill="#94a3b8" />
+                <rect x="75" y="69" width="30" height="3" rx="1.5" fill="#94A3B8" />
 
                 {/* Right Pedestal: Compact Audio / Smart Gadget */}
-                <rect x="130" y="42" width="24" height="36" rx="5" fill="#f8fafc" stroke="#cbd5e1" strokeWidth="1.5" />
-                <rect x="134" y="47" width="16" height="14" rx="2" fill="#0f172a" />
-                <circle cx="142" cy="68" r="3.5" fill="#ef4a23" />
+                <rect x="130" y="42" width="24" height="36" rx="5" fill="#F8FAFC" stroke="#E2E8F0" strokeWidth="1.5" />
+                <rect x="134" y="47" width="16" height="14" rx="2" fill="#0F172A" />
+                <circle cx="142" cy="68" r="3.5" fill="#F97316" />
               </g>
             </svg>
           </>
@@ -237,7 +237,7 @@ export function FlashSaleSection({
 
         <Link
           href={showAllHref}
-          className="inline-flex items-center justify-center whitespace-nowrap rounded-control bg-brand-blue px-4 py-2 text-xs font-semibold text-white shadow-sm transition-colors hover:bg-brand-blueDark"
+          className="inline-flex items-center justify-center whitespace-nowrap rounded-control bg-brand-orange px-4 py-2 text-xs font-semibold text-white shadow-sm transition-colors hover:bg-brand-orangeHover"
         >
           Show All
         </Link>

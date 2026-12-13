@@ -20,7 +20,7 @@ export function AnnouncementBar({
     <div
       role="region"
       aria-label="Store announcement"
-      className="w-full rounded-full bg-white shadow-card border border-brand-border/70 px-4 sm:px-5 py-2.5 flex items-center gap-3"
+      className="w-full rounded-full bg-brand-grayBg shadow-card border border-brand-border px-4 sm:px-5 py-2.5 flex items-center gap-3"
     >
       <div className="announcement-marquee-viewport flex-1 min-w-0 overflow-hidden">
         <div
@@ -42,7 +42,7 @@ export function AnnouncementBar({
         type="button"
         onClick={() => setIsPaused((prev) => !prev)}
         aria-label={isPaused ? "Play announcement" : "Pause announcement"}
-        className="flex-shrink-0 inline-flex items-center justify-center h-6 w-6 rounded-full text-brand-textMuted hover:text-brand-orange hover:bg-brand-grayBg transition-colors"
+        className="flex-shrink-0 inline-flex items-center justify-center h-6 w-6 rounded-full text-brand-textMuted hover:text-brand-blue hover:bg-white transition-colors"
       >
         {isPaused ? (
           <Play className="h-3.5 w-3.5 fill-current" aria-hidden="true" />

@@ -71,7 +71,7 @@ function CategoryOutlineIcon({ id }: { id: FeaturedCategoryIconId }) {
     strokeLinecap: "round" as const,
     strokeLinejoin: "round" as const,
     className:
-      "h-11 w-11 text-brand-textMain group-hover:text-brand-orange transition-colors flex-shrink-0",
+      "h-11 w-11 text-brand-textMain group-hover:text-brand-blue transition-colors flex-shrink-0",
     "aria-hidden": true as const,
     focusable: "false" as const,
   };
@@ -307,10 +307,10 @@ export function FeaturedCategories({
           <li key={item.id} className="flex">
             <Link
               href={item.href}
-              className="w-full h-full min-h-[124px] sm:min-h-[132px] rounded-xl bg-white shadow-card hover:shadow-cardHover border border-brand-border/60 hover:border-brand-orange/35 px-2.5 py-4 flex flex-col items-center justify-center gap-3 text-center transition-all group"
+              className="w-full h-full min-h-[124px] sm:min-h-[132px] rounded-xl bg-white shadow-card hover:shadow-cardHover border border-brand-border hover:border-brand-blue/40 px-2.5 py-4 flex flex-col items-center justify-center gap-3 text-center transition-all group"
             >
               <CategoryOutlineIcon id={item.id} />
-              <span className="text-[13px] font-medium text-brand-textMain group-hover:text-brand-orange transition-colors leading-snug">
+              <span className="text-[13px] font-medium text-brand-textMain group-hover:text-brand-blue transition-colors leading-snug">
                 {item.label}
               </span>
             </Link>

@@ -21,7 +21,7 @@ export default function ComparePage() {
       <Breadcrumbs items={[{ label: "Compare Products" }]} />
 
       {/* Exactly ONE h1 */}
-      <div className="bg-white p-4 sm:p-6 rounded-lg border border-gray-200 flex flex-wrap items-center justify-between gap-3">
+      <div className="bg-white p-4 sm:p-6 rounded-lg border border-brand-border shadow-card flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-xl sm:text-2xl font-bold text-brand-textMain flex items-center gap-2">
             <SlidersHorizontal className="h-6 w-6 text-brand-orange" aria-hidden="true" />

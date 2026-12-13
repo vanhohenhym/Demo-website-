@@ -44,18 +44,18 @@ function StarTechLogo() {
     >
       <defs>
         <linearGradient id="st-ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#38bdf8" />
-          <stop offset="55%" stopColor="#2563eb" />
-          <stop offset="100%" stopColor="#f59e0b" />
+          <stop offset="0%" stopColor="#ffffff" />
+          <stop offset="55%" stopColor="#bfdbfe" />
+          <stop offset="100%" stopColor="#f97316" />
         </linearGradient>
         <linearGradient id="st-star-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stopColor="#fbbf24" />
-          <stop offset="50%" stopColor="#f97316" />
-          <stop offset="100%" stopColor="#ef4a23" />
+          <stop offset="0%" stopColor="#fde68a" />
+          <stop offset="50%" stopColor="#fb923c" />
+          <stop offset="100%" stopColor="#f97316" />
         </linearGradient>
         <linearGradient id="st-tech-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stopColor="#60a5fa" />
-          <stop offset="100%" stopColor="#22d3ee" />
+          <stop offset="0%" stopColor="#ffffff" />
+          <stop offset="100%" stopColor="#dbeafe" />
         </linearGradient>
       </defs>
 
@@ -71,16 +71,16 @@ function StarTechLogo() {
       <path
         d="M 28 11 C 46 3, 94 2, 126 11"
         fill="none"
-        stroke="#38bdf8"
+        stroke="#bfdbfe"
         strokeWidth="1.6"
         strokeLinecap="round"
-        opacity="0.7"
+        opacity="0.8"
       />
 
       {/* Crisp geometric 4-point star spark */}
       <path
         d="M 134 10 L 136 14 L 140 16 L 136 18 L 134 22 L 132 18 L 128 16 L 132 14 Z"
-        fill="#fbbf24"
+        fill="#fde68a"
       />
 
       {/* STAR wordmark */}
@@ -115,7 +115,7 @@ function StarTechLogo() {
       <text
         x="71"
         y="49"
-        fill="#94a3b8"
+        fill="#dbeafe"
         fontFamily="system-ui, -apple-system, Segoe UI, sans-serif"
         fontWeight="600"
         fontSize="5.4"
@@ -130,8 +130,8 @@ function StarTechLogo() {
 export function Header() {
   return (
     <header className="w-full sticky top-0 z-50 no-print">
-      {/* Top Dark Navy Bar */}
-      <div className="w-full bg-brand-navy text-white">
+      {/* Top Primary Blue Bar */}
+      <div className="w-full bg-brand-blue text-white">
         <div className="max-w-site mx-auto px-4 py-2.5 lg:py-3 flex flex-wrap lg:flex-nowrap items-center justify-between gap-x-4 gap-y-2.5">
           {/* Left: Mobile Menu Trigger + Brand Logo */}
           <div className="flex items-center gap-2.5 flex-shrink-0">
@@ -158,7 +158,7 @@ export function Header() {
                   popoverTarget="mobile-nav-drawer"
                   popoverTargetAction="hide"
                   aria-label="Close menu"
-                  className="inline-flex items-center justify-center h-8 w-8 rounded-control text-gray-300 hover:text-white hover:bg-white/10 transition-colors"
+                  className="inline-flex items-center justify-center h-8 w-8 rounded-control text-blue-100 hover:text-white hover:bg-white/10 transition-colors"
                 >
                   <X className="h-4 w-4" aria-hidden="true" />
                 </button>
@@ -188,7 +188,7 @@ export function Header() {
                 </Link>
               </div>
 
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-gray-400 mb-2 px-1">
+              <p className="text-[11px] font-semibold uppercase tracking-wider text-blue-200 mb-2 px-1">
                 Categories
               </p>
               <ul className="grid grid-cols-2 gap-1 text-xs">
@@ -196,7 +196,7 @@ export function Header() {
                   <li key={cat.slug}>
                     <Link
                       href={`/category/${cat.slug}`}
-                      className="block rounded-control px-2.5 py-2 text-gray-200 hover:bg-white/10 hover:text-brand-orange transition-colors"
+                      className="block rounded-control px-2.5 py-2 text-blue-50 hover:bg-white/10 hover:text-brand-orange transition-colors"
                     >
                       {cat.name}
                     </Link>
@@ -216,7 +216,7 @@ export function Header() {
                     <li key={sub.slug}>
                       <Link
                         href={`/category/${sub.slug}`}
-                        className="flex items-center justify-between rounded-control px-2.5 py-1.5 text-gray-200 hover:bg-white/10 hover:text-brand-orange transition-colors"
+                        className="flex items-center justify-between rounded-control px-2.5 py-1.5 text-blue-50 hover:bg-white/10 hover:text-brand-orange transition-colors"
                       >
                         <span>{sub.name}</span>
                         {sub.hasChildren ? (
@@ -284,10 +284,10 @@ export function Header() {
                 aria-hidden="true"
               />
               <div className="hidden xl:flex flex-col leading-tight">
-                <span className="text-[14px] font-semibold text-white group-hover:text-brand-orange transition-colors">
+                <span className="text-[14px] font-semibold text-white group-hover:text-orange-200 transition-colors">
                   Offers
                 </span>
-                <span className="text-[11px] text-gray-400">Latest Offers</span>
+                <span className="text-[11px] text-blue-100">Latest Offers</span>
               </div>
               <span className="sr-only xl:hidden">Offers — Latest Offers</span>
             </Link>
@@ -301,10 +301,10 @@ export function Header() {
                 aria-hidden="true"
               />
               <div className="hidden xl:flex flex-col leading-tight">
-                <span className="text-[14px] font-semibold text-white group-hover:text-brand-orange transition-colors">
+                <span className="text-[14px] font-semibold text-white group-hover:text-orange-200 transition-colors">
                   11.11
                 </span>
-                <span className="text-[11px] text-gray-400">Special Deals</span>
+                <span className="text-[11px] text-blue-100">Special Deals</span>
               </div>
               <span className="sr-only xl:hidden">11.11 — Special Deals</span>
             </Link>
@@ -319,18 +319,18 @@ export function Header() {
                 aria-hidden="true"
               />
               <div className="hidden xl:flex flex-col leading-tight">
-                <span className="text-[14px] font-semibold text-white group-hover:text-brand-orange transition-colors">
+                <span className="text-[14px] font-semibold text-white group-hover:text-orange-200 transition-colors">
                   Account
                 </span>
-                <span className="text-[11px] text-gray-400">Register or Login</span>
+                <span className="text-[11px] text-blue-100">Register or Login</span>
               </div>
               <span className="sr-only xl:hidden">Account — Register or Login</span>
             </Link>
 
-            {/* PC Builder Gradient CTA */}
+            {/* PC Builder Tech Orange CTA */}
             <Link
               href="/pc-builder"
-              className="inline-flex items-center justify-center h-[38px] lg:h-[42px] px-4 lg:px-5 rounded-control text-[13px] font-semibold text-white whitespace-nowrap bg-gradient-to-r from-[#0ea5e9] via-[#2563eb] to-brand-blue hover:from-[#0284c7] hover:via-[#1d4ed8] hover:to-brand-blueDeep shadow-sm transition-all"
+              className="inline-flex items-center justify-center h-[38px] lg:h-[42px] px-4 lg:px-5 rounded-control text-[13px] font-semibold text-white whitespace-nowrap bg-brand-orange hover:bg-brand-orangeHover shadow-sm transition-colors"
             >
               PC Builder
             </Link>
@@ -355,7 +355,7 @@ export function Header() {
                     <Link
                       href={`/category/${cat.slug}`}
                       aria-haspopup="menu"
-                      className="inline-flex items-center gap-0.5 px-2.5 xl:px-1.5 py-3 text-[13px] font-semibold text-brand-textMain hover:text-brand-orange group-hover/component:text-brand-orange transition-colors"
+                      className="inline-flex items-center gap-0.5 px-2.5 xl:px-1.5 py-3 text-[13px] font-semibold text-brand-textMain hover:text-brand-blue group-hover/component:text-brand-blue transition-colors"
                     >
                       <span>{cat.name}</span>
                     </Link>
@@ -370,7 +370,7 @@ export function Header() {
                           key={sub.slug}
                           role="menuitem"
                           href={`/category/${sub.slug}`}
-                          className="flex items-center justify-between px-3.5 py-1.5 text-[13px] font-normal text-brand-textMain hover:bg-brand-orange hover:text-white group/subitem transition-colors"
+                          className="flex items-center justify-between px-3.5 py-1.5 text-[13px] font-normal text-brand-textMain hover:bg-brand-blue hover:text-white group/subitem transition-colors"
                         >
                           <span>{sub.name}</span>
                           {sub.hasChildren ? (
@@ -390,7 +390,7 @@ export function Header() {
                 <li key={cat.slug} className="flex-shrink-0">
                   <Link
                     href={`/category/${cat.slug}`}
-                    className="inline-flex items-center px-2.5 xl:px-1.5 py-3 text-[13px] font-semibold text-brand-textMain hover:text-brand-orange transition-colors"
+                    className="inline-flex items-center px-2.5 xl:px-1.5 py-3 text-[13px] font-semibold text-brand-textMain hover:text-brand-blue transition-colors"
                   >
                     {cat.name}
                   </Link>

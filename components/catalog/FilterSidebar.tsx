@@ -280,7 +280,7 @@ export function FilterSidebar({
                 autoCorrect="off"
                 autoCapitalize="none"
                 spellCheck={false}
-                className="min-w-0 flex-1 rounded-control border border-gray-300 px-2.5 py-1.5 text-xs text-brand-textMain placeholder:text-brand-textMuted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
+                className="min-w-0 flex-1 rounded-control border border-brand-border px-2.5 py-1.5 text-xs text-brand-textMain placeholder:text-brand-textMuted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
               />
               <button
                 type="submit"
@@ -324,7 +324,7 @@ export function FilterSidebar({
                     value={minInput}
                     onChange={(e) => setMinInput(e.target.value)}
                     placeholder="0"
-                    className="w-full rounded-control border border-gray-300 px-2 py-1.5 text-xs text-brand-textMain tabular-nums focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
+                    className="w-full rounded-control border border-brand-border px-2 py-1.5 text-xs text-brand-textMain tabular-nums focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
                   />
                 </div>
                 <div>
@@ -343,13 +343,13 @@ export function FilterSidebar({
                     value={maxInput}
                     onChange={(e) => setMaxInput(e.target.value)}
                     placeholder="Any"
-                    className="w-full rounded-control border border-gray-300 px-2 py-1.5 text-xs text-brand-textMain tabular-nums focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
+                    className="w-full rounded-control border border-brand-border px-2 py-1.5 text-xs text-brand-textMain tabular-nums focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
                   />
                 </div>
               </div>
               <button
                 type="submit"
-                className="w-full rounded-control bg-brand-blue px-3 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-brand-blueDark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-1"
+                className="w-full rounded-control bg-brand-orange px-3 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-brand-orangeHover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-1"
               >
                 Apply Price
               </button>

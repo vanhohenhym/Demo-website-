@@ -99,7 +99,7 @@ export function CompareBar() {
                     key={item.id}
                     className="flex shrink-0 items-center gap-2 rounded-control border border-brand-border bg-brand-grayBg/50 px-2 py-1 max-w-[190px] sm:max-w-[210px]"
                   >
-                    <div className="relative flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded bg-white border border-brand-border/60">
+                    <div className="relative flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded bg-brand-grayBg border border-brand-border/60">
                       <SafeProductImage
                         src={item.imageUrl}
                         alt={item.imageAlt || item.name}

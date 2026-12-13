@@ -387,7 +387,7 @@ export default async function ProductDetailPage({
                     <span className="sr-only">Regular price: </span>
                     {formatBdt(product.price)}
                   </del>
-                  <span className="inline-flex items-center gap-1 rounded-full bg-brand-badgePurple px-2.5 py-0.5 text-[11px] font-semibold text-white">
+                  <span className="inline-flex items-center gap-1 rounded-full bg-brand-orange px-2.5 py-0.5 text-[11px] font-semibold text-white">
                     <Tag className="h-3 w-3" aria-hidden="true" />
                     <span>Save {formatBdt(savingsAmount)}</span>
                   </span>
@@ -409,7 +409,7 @@ export default async function ProductDetailPage({
           {product.warranty ? (
             <div className="inline-flex items-center gap-2 text-xs font-medium text-brand-textMain">
               <ShieldCheck
-                className="h-4 w-4 text-emerald-600"
+                className="h-4 w-4 text-brand-blue"
                 aria-hidden="true"
               />
               <span>
@@ -423,7 +423,7 @@ export default async function ProductDetailPage({
             {builderSlot ? (
               <Link
                 href={`/pc-builder?add=${encodeURIComponent(product.slug)}&slot=${encodeURIComponent(builderSlot)}`}
-                className="inline-flex items-center gap-2 rounded-control bg-brand-blue px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-brand-blueDark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-1"
+                className="inline-flex items-center gap-2 rounded-control bg-brand-orange px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-brand-orangeHover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-1"
               >
                 <Cpu className="h-4 w-4" aria-hidden="true" />
                 <span>Add to PC Builder</span>
@@ -486,7 +486,7 @@ export default async function ProductDetailPage({
             <tbody className="divide-y divide-brand-border bg-white">
               {specRows.length > 0 ? (
                 specRows.map((row) => (
-                  <tr key={`${row.label}-${row.value}`} className="hover:bg-brand-grayBg/40">
+                  <tr key={`${row.label}-${row.value}`} className="odd:bg-white even:bg-brand-grayBg/60 hover:bg-brand-grayBg">
                     <th
                       scope="row"
                       className="w-1/3 px-4 py-2.5 font-medium text-brand-textMuted"
@@ -498,19 +498,19 @@ export default async function ProductDetailPage({
                     </td>
                     <td className="px-4 py-2.5">
                       {row.source === "parsed" ? (
-                        <span className="inline-flex items-center rounded bg-amber-50 px-2 py-0.5 text-[11px] font-medium text-amber-800 ring-1 ring-amber-200">
+                        <span className="inline-flex items-center rounded bg-brand-grayBg px-2 py-0.5 text-[11px] font-medium text-brand-textMain ring-1 ring-brand-border">
                           Parsed ({row.confidence ?? "medium"})
                         </span>
                       ) : row.source === "override" ? (
-                        <span className="inline-flex items-center rounded bg-sky-50 px-2 py-0.5 text-[11px] font-medium text-sky-700 ring-1 ring-sky-200">
+                        <span className="inline-flex items-center rounded bg-brand-navy/10 px-2 py-0.5 text-[11px] font-medium text-brand-navy ring-1 ring-brand-navy/20">
                           Override ({row.confidence ?? "high"})
                         </span>
                       ) : row.source === "raw" ? (
-                        <span className="inline-flex items-center rounded bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
+                        <span className="inline-flex items-center rounded bg-brand-grayBg px-2 py-0.5 text-[11px] font-medium text-brand-textMuted">
                           CMS Raw
                         </span>
                       ) : (
-                        <span className="inline-flex items-center rounded bg-emerald-50 px-2 py-0.5 text-[11px] font-medium text-emerald-700 ring-1 ring-emerald-200">
+                        <span className="inline-flex items-center rounded bg-brand-blue/10 px-2 py-0.5 text-[11px] font-medium text-brand-blue ring-1 ring-brand-blue/20">
                           Explicit
                         </span>
                       )}

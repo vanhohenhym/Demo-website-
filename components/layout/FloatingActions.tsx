@@ -17,7 +17,7 @@ export function FloatingActions() {
       <Link
         href="/compare"
         aria-label={`Compare (${compareCount} items)`}
-        className="relative flex flex-col items-center justify-center w-[58px] h-[58px] rounded-control bg-brand-navy hover:bg-brand-blue text-white shadow-dock border border-white/10 transition-colors group"
+        className="relative flex flex-col items-center justify-center w-[58px] h-[58px] rounded-control bg-brand-navy hover:bg-brand-blue text-white shadow-dock border border-white/15 hover:border-brand-orange transition-colors group"
       >
         <span
           aria-hidden="true"
@@ -26,7 +26,7 @@ export function FloatingActions() {
           {compareCount}
         </span>
         <CopyPlus
-          className="h-[19px] w-[19px] mb-1 transition-transform group-hover:scale-105"
+          className="h-[19px] w-[19px] mb-1 transition-transform group-hover:scale-105 group-hover:text-brand-orange"
           strokeWidth={1.9}
           aria-hidden="true"
         />
@@ -39,10 +39,10 @@ export function FloatingActions() {
       <Link
         href="/pc-builder"
         aria-label="PC Builder"
-        className="relative flex flex-col items-center justify-center w-[58px] h-[58px] rounded-control bg-brand-navy hover:bg-brand-blue text-white shadow-dock border border-white/10 transition-colors group"
+        className="relative flex flex-col items-center justify-center w-[58px] h-[58px] rounded-control bg-brand-navy hover:bg-brand-blue text-white shadow-dock border border-white/15 hover:border-brand-orange transition-colors group"
       >
         <Cpu
-          className="h-[19px] w-[19px] mb-1 transition-transform group-hover:scale-105"
+          className="h-[19px] w-[19px] mb-1 transition-transform group-hover:scale-105 group-hover:text-brand-orange"
           strokeWidth={1.9}
           aria-hidden="true"
         />

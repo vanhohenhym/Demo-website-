@@ -116,7 +116,7 @@ export function CompareTable() {
 
       {/* Partial State Notice */}
       {count === 1 ? (
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-amber-200 bg-amber-50/80 px-4 py-3 text-xs text-amber-900">
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-brand-blue/25 bg-brand-flashBg px-4 py-3 text-xs text-brand-navy">
           <span>
             Add at least 1 more{" "}
             <strong>{categoryName ?? "product"}</strong> to highlight
@@ -162,7 +162,7 @@ export function CompareTable() {
                       <div className="flex items-start justify-between gap-2">
                         <Link
                           href={`/product/${item.slug}`}
-                          className="relative flex h-24 w-24 items-center justify-center overflow-hidden rounded border border-brand-border/60 bg-white p-1.5 hover:border-brand-blue"
+                          className="relative flex h-24 w-24 items-center justify-center overflow-hidden rounded border border-brand-border/60 bg-brand-grayBg p-1.5 hover:border-brand-blue"
                         >
                           <SafeProductImage
                             src={item.imageUrl}
@@ -221,20 +221,20 @@ export function CompareTable() {
                     key={row.key}
                     className={
                       row.hasDifference
-                        ? "bg-amber-50/80"
-                        : "bg-white hover:bg-brand-grayBg/40"
+                        ? "bg-brand-orange/5"
+                        : "odd:bg-white even:bg-brand-grayBg/50 hover:bg-brand-grayBg"
                     }
                   >
                     <th
                       scope="row"
                       className={`sticky left-0 z-10 border-b border-r border-brand-border px-4 py-3 font-semibold text-brand-textMain ${
-                        row.hasDifference ? "bg-amber-50" : "bg-white"
+                        row.hasDifference ? "bg-orange-50/80" : "bg-white"
                       }`}
                     >
                       <div className="flex flex-wrap items-center justify-between gap-1.5">
                         <span>{row.label}</span>
                         {row.hasDifference ? (
-                          <span className="rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-amber-800 ring-1 ring-amber-200">
+                          <span className="rounded bg-brand-orange/15 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-brand-orange ring-1 ring-brand-orange/30">
                             Differs
                           </span>
                         ) : null}

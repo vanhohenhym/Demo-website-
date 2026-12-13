@@ -254,7 +254,7 @@ export function ContactForm() {
     }`;
 
   return (
-    <div className="md:col-span-2 bg-white p-6 rounded-lg border border-gray-200">
+    <div className="md:col-span-2 bg-white p-6 rounded-lg border border-brand-border shadow-card">
       <h2 id="contact-form-heading" className="text-base font-bold text-brand-textMain mb-4">
         Send Us a Message
       </h2>
@@ -501,10 +501,10 @@ export function ContactForm() {
 
         <Button
           type="submit"
-          variant="primary"
+          variant="secondary"
           size="md"
           disabled={status === "loading"}
-          className="gap-2"
+          className="gap-2 bg-brand-orange hover:bg-brand-orangeHover text-white"
         >
           <Send className="h-3.5 w-3.5" aria-hidden="true" />
           <span>{status === "loading" ? "Sending..." : "Submit Message"}</span>

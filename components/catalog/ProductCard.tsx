@@ -85,8 +85,8 @@ function ProductComponentArtwork({
             <rect x="121" y="26" width="5" height="34" rx="1" fill="#94a3b8" />
             <rect x="44" y="70" width="52" height="5" rx="1.5" fill="#e2e8f0" />
             <rect x="44" y="81" width="44" height="4" rx="1.5" fill="#64748b" />
-            <rect x="102" y="69" width="22" height="22" rx="3" fill="#3749bb" opacity="0.9" />
-            <circle cx="113" cy="80" r="5" fill="#ef4a23" />
+            <rect x="102" y="69" width="22" height="22" rx="3" fill="#2563EB" opacity="0.9" />
+            <circle cx="113" cy="80" r="5" fill="#F97316" />
           </g>
         );
       case "cpu":
@@ -97,7 +97,7 @@ function ProductComponentArtwork({
             <rect x="60" y="40" width="40" height="40" rx="3" fill="#f8fafc" stroke="#cbd5e1" strokeWidth="1" />
             <path d="M52 20v-6M68 20v-6M84 20v-6M100 20v-6M52 100v6M68 100v6M84 100v6M100 100v6" stroke="#f59e0b" strokeWidth="2.5" strokeLinecap="round" />
             <path d="M40 36h-6M40 52h-6M40 68h-6M40 84h-6M120 36h6M120 52h6M120 68h6M120 84h6" stroke="#f59e0b" strokeWidth="2.5" strokeLinecap="round" />
-            <polygon points="54,84 62,84 54,76" fill="#ef4a23" />
+            <polygon points="54,84 62,84 54,76" fill="#F97316" />
           </g>
         );
       case "gpu":
@@ -106,11 +106,11 @@ function ProductComponentArtwork({
             <rect x="18" y="36" width="124" height="52" rx="7" fill="#0f172a" stroke="#334155" strokeWidth="2" />
             <rect x="24" y="42" width="112" height="40" rx="4" fill="#1e293b" />
             <circle cx="48" cy="62" r="14" fill="#0f172a" stroke="#475569" strokeWidth="2" />
-            <circle cx="48" cy="62" r="5" fill="#3749bb" />
+            <circle cx="48" cy="62" r="5" fill="#2563EB" />
             <circle cx="80" cy="62" r="14" fill="#0f172a" stroke="#475569" strokeWidth="2" />
-            <circle cx="80" cy="62" r="5" fill="#ef4a23" />
+            <circle cx="80" cy="62" r="5" fill="#F97316" />
             <circle cx="112" cy="62" r="14" fill="#0f172a" stroke="#475569" strokeWidth="2" />
-            <circle cx="112" cy="62" r="5" fill="#3749bb" />
+            <circle cx="112" cy="62" r="5" fill="#2563EB" />
             <rect x="28" y="32" width="60" height="4" rx="2" fill="#38bdf8" />
             <rect x="30" y="88" width="42" height="5" rx="1" fill="#f59e0b" />
           </g>
@@ -124,7 +124,7 @@ function ProductComponentArtwork({
             <circle cx="68" cy="60" r="5" fill="#f59e0b" />
             <rect x="100" y="38" width="22" height="10" rx="2" fill="#334155" />
             <rect x="100" y="54" width="22" height="10" rx="2" fill="#334155" />
-            <rect x="100" y="70" width="22" height="10" rx="2" fill="#ef4a23" />
+            <rect x="100" y="70" width="22" height="10" rx="2" fill="#F97316" />
           </g>
         );
       case "ram":
@@ -144,7 +144,7 @@ function ProductComponentArtwork({
         return (
           <g>
             <rect x="24" y="42" width="112" height="34" rx="4" fill="#0f172a" stroke="#334155" strokeWidth="2" />
-            <rect x="36" y="49" width="24" height="20" rx="2" fill="#3749bb" />
+            <rect x="36" y="49" width="24" height="20" rx="2" fill="#2563EB" />
             <rect x="66" y="49" width="38" height="20" rx="2" fill="#1e293b" stroke="#475569" strokeWidth="1" />
             <line x1="72" y1="56" x2="96" y2="56" stroke="#38bdf8" strokeWidth="2" strokeLinecap="round" />
             <line x1="72" y1="62" x2="88" y2="62" stroke="#94a3b8" strokeWidth="2" strokeLinecap="round" />
@@ -167,7 +167,7 @@ function ProductComponentArtwork({
             <rect x="44" y="16" width="72" height="88" rx="6" fill="#1e293b" stroke="#334155" strokeWidth="2" />
             <rect x="52" y="24" width="38" height="66" rx="3" fill="#0f172a" stroke="#475569" strokeWidth="1.5" />
             <circle cx="71" cy="40" r="9" fill="none" stroke="#38bdf8" strokeWidth="1.8" />
-            <circle cx="71" cy="64" r="9" fill="none" stroke="#ef4a23" strokeWidth="1.8" />
+            <circle cx="71" cy="64" r="9" fill="none" stroke="#F97316" strokeWidth="1.8" />
             <rect x="96" y="24" width="12" height="66" rx="2" fill="#334155" />
             <line x1="102" y1="30" x2="102" y2="82" stroke="#38bdf8" strokeWidth="2" strokeLinecap="round" />
           </g>
@@ -188,7 +188,7 @@ function ProductComponentArtwork({
             <rect x="26" y="48" width="108" height="6" rx="1.5" fill="#475569" />
             <rect x="26" y="58" width="108" height="6" rx="1.5" fill="#38bdf8" opacity="0.8" />
             <rect x="26" y="68" width="24" height="6" rx="1.5" fill="#475569" />
-            <rect x="54" y="68" width="52" height="6" rx="1.5" fill="#ef4a23" />
+            <rect x="54" y="68" width="52" height="6" rx="1.5" fill="#F97316" />
             <rect x="110" y="68" width="24" height="6" rx="1.5" fill="#475569" />
           </g>
         );
@@ -198,7 +198,7 @@ function ProductComponentArtwork({
             <rect x="56" y="20" width="48" height="80" rx="24" fill="#1e293b" stroke="#334155" strokeWidth="2" />
             <line x1="80" y1="20" x2="80" y2="52" stroke="#475569" strokeWidth="1.5" />
             <line x1="56" y1="52" x2="104" y2="52" stroke="#475569" strokeWidth="1.5" />
-            <rect x="77" y="30" width="6" height="14" rx="3" fill="#ef4a23" />
+            <rect x="77" y="30" width="6" height="14" rx="3" fill="#F97316" />
             <circle cx="80" cy="74" r="5" fill="#38bdf8" opacity="0.85" />
           </g>
         );
@@ -207,7 +207,7 @@ function ProductComponentArtwork({
           <g>
             <rect x="34" y="24" width="92" height="72" rx="8" fill="#1e293b" stroke="#334155" strokeWidth="2" />
             <circle cx="80" cy="60" r="20" fill="#0f172a" stroke="#38bdf8" strokeWidth="2" />
-            <circle cx="80" cy="60" r="7" fill="#ef4a23" />
+            <circle cx="80" cy="60" r="7" fill="#F97316" />
           </g>
         );
     }
@@ -227,14 +227,14 @@ function ProductComponentArtwork({
       >
         <defs>
           <linearGradient id={ramRgbId} x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#ef4a23" />
-            <stop offset="50%" stopColor="#38bdf8" />
-            <stop offset="100%" stopColor="#6e2594" />
+            <stop offset="0%" stopColor="#F97316" />
+            <stop offset="50%" stopColor="#2563EB" />
+            <stop offset="100%" stopColor="#1E3A8A" />
           </linearGradient>
           <linearGradient id={screenGlowId} x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#1e3a8a" />
-            <stop offset="55%" stopColor="#3749bb" />
-            <stop offset="100%" stopColor="#0ea5e9" />
+            <stop offset="0%" stopColor="#1E3A8A" />
+            <stop offset="55%" stopColor="#2563EB" />
+            <stop offset="100%" stopColor="#38bdf8" />
           </linearGradient>
         </defs>
         {renderShape()}
@@ -262,20 +262,20 @@ function OfficialWarrantyBadge({ warranty }: { warranty: string }) {
       >
         <path
           d="M10 1.5L2.5 4.8v5.5c0 4.6 3.2 8.7 7.5 10.2 4.3-1.5 7.5-5.6 7.5-10.2V4.8L10 1.5z"
-          fill="#fff7ed"
-          stroke="#244b7d"
+          fill="#F8FAFC"
+          stroke="#1D4ED8"
           strokeWidth="1.6"
         />
         <path
           d="M6.8 11.2l2.2 2.2 4.4-4.6"
-          stroke="#f59e0b"
+          stroke="#F97316"
           strokeWidth="2"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
       </svg>
       <span className="flex flex-col leading-none">
-        <span className="text-[8px] font-extrabold tracking-tight text-amber-600">
+        <span className="text-[8px] font-extrabold tracking-tight text-brand-orange">
           OFFICIAL
         </span>
         <span className="text-[7px] font-bold tracking-wider text-brand-blueDark">
@@ -295,7 +295,7 @@ function FreeGiftRibbon({
 }) {
   return (
     <div
-      className={`pointer-events-none absolute bottom-2 left-2 z-10 inline-flex items-center gap-1.5 rounded bg-gradient-to-r from-brand-blue to-brand-sky px-2 py-1 text-white shadow-sm ${
+      className={`pointer-events-none absolute bottom-2 left-2 z-10 inline-flex items-center gap-1.5 rounded bg-gradient-to-r from-brand-blue to-brand-blueDark px-2 py-1 text-white shadow-sm ${
         hasWarrantyBadge ? "max-w-[calc(100%-6.25rem)]" : "max-w-[calc(100%-1rem)]"
       }`}
       title={`Free Gift: ${giftText}`}
@@ -366,13 +366,13 @@ export function ProductCard({
     <article className="group relative flex h-full flex-col overflow-hidden rounded-lg border border-brand-border/60 bg-white shadow-card transition-shadow duration-200 hover:shadow-cardHover focus-within:ring-2 focus-within:ring-brand-orange/60">
       {/* Top-left Save / Gift / Promo Pill Badge */}
       {computedBadge ? (
-        <span className="pointer-events-none absolute left-0 top-2.5 z-10 max-w-[calc(100%-0.75rem)] truncate rounded-r-full bg-brand-badgePurple px-2.5 py-0.5 text-[11px] font-semibold leading-tight text-white shadow-sm tabular-nums">
+        <span className="pointer-events-none absolute left-0 top-2.5 z-10 max-w-[calc(100%-0.75rem)] truncate rounded-r-full bg-brand-orange px-2.5 py-0.5 text-[11px] font-semibold leading-tight text-white shadow-sm tabular-nums">
           {computedBadge}
         </span>
       ) : null}
 
       {/* Product Visual Frame */}
-      <div className="relative flex h-44 w-full items-center justify-center overflow-hidden border-b border-brand-grayBg bg-white px-3 pb-3 pt-7 sm:h-48">
+      <div className="relative flex h-44 w-full items-center justify-center overflow-hidden border-b border-brand-border/60 bg-brand-grayBg px-3 pb-3 pt-7 sm:h-48">
         <SafeProductImage
           src={primaryImage?.url}
           alt={imageAlt}
@@ -443,7 +443,7 @@ export function ProductCard({
           {builderMode ? (
             <Link
               href={builderHref}
-              className="relative z-10 inline-flex w-full items-center justify-center rounded-control bg-brand-blue px-3 py-2 text-xs font-semibold text-white transition-colors hover:bg-brand-blueDark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-1"
+              className="relative z-10 inline-flex w-full items-center justify-center rounded-control bg-brand-orange px-3 py-2 text-xs font-semibold text-white transition-colors hover:bg-brand-orangeHover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-1"
             >
               Add to PC Builder
             </Link>

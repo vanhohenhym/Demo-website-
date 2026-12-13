@@ -13,7 +13,7 @@ export default async function Image() {
       <div
         style={{
           fontSize: 48,
-          background: "#081621",
+          background: "#1E3A8A",
           width: "100%",
           height: "100%",
           display: "flex",
@@ -33,7 +33,7 @@ export default async function Image() {
             style={{
               fontSize: 72,
               fontWeight: 900,
-              color: "#ef4a23",
+              color: "#F97316",
               letterSpacing: 2,
             }}
           >
@@ -43,7 +43,7 @@ export default async function Image() {
         <div
           style={{
             fontSize: 28,
-            color: "#94a3b8",
+            color: "#dbeafe",
             textAlign: "center",
             maxWidth: 800,
             lineHeight: 1.4,
@@ -57,7 +57,7 @@ export default async function Image() {
             display: "flex",
             gap: 16,
             fontSize: 20,
-            color: "#cbd5e1",
+            color: "#bfdbfe",
           }}
         >
           <span>PC Builder</span>

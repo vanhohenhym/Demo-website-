@@ -259,7 +259,7 @@ export default async function BrandCategoryPage({
             {hasCompatParams ? (
               <Link
                 href={ignoreCompatHref}
-                className="inline-flex items-center rounded-control border border-brand-blue/40 bg-white px-3 py-1.5 font-semibold text-brand-blue transition-colors hover:bg-gray-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
+                className="inline-flex items-center rounded-control border border-brand-blue/40 bg-white px-3 py-1.5 font-semibold text-brand-blue transition-colors hover:bg-brand-grayBg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
               >
                 Ignore compatibility filter
               </Link>

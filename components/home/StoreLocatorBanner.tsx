@@ -16,7 +16,7 @@ export function StoreLocatorBanner({
   href = "/contact",
 }: StoreLocatorBannerProps) {
   return (
-    <section className="w-full rounded-xl overflow-hidden bg-gradient-to-r from-brand-storeCyan via-brand-storeBlue to-brand-storeNavy text-white shadow-card">
+    <section className="w-full rounded-xl overflow-hidden bg-gradient-to-r from-brand-blue via-brand-blueDark to-brand-navy text-white shadow-card">
       <div className="px-6 sm:px-9 py-6 sm:py-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
         <div className="flex items-center gap-4">
           <svg
@@ -30,10 +30,10 @@ export function StoreLocatorBanner({
           </svg>
 
           <div>
-            <h2 className="text-xl sm:text-2xl font-bold leading-tight tracking-tight text-white drop-shadow-[0_1px_2px_rgba(0,32,119,0.4)]">
+            <h2 className="text-xl sm:text-2xl font-bold leading-tight tracking-tight text-white drop-shadow-sm">
               {heading}
             </h2>
-            <p className="text-xs sm:text-sm text-white/95 mt-1 drop-shadow-[0_1px_2px_rgba(0,32,119,0.35)]">
+            <p className="text-xs sm:text-sm text-blue-50 mt-1">
               {subtitle}
             </p>
           </div>
@@ -41,7 +41,7 @@ export function StoreLocatorBanner({
 
         <Link
           href={href}
-          className="inline-flex items-center justify-center gap-2.5 rounded-full bg-brand-storeGold hover:bg-brand-storeGoldHover text-brand-navy text-sm font-bold px-7 py-3 shadow-md transition-colors whitespace-nowrap flex-shrink-0 focus-visible:outline-2 focus-visible:outline-white focus-visible:outline-offset-2"
+          className="inline-flex items-center justify-center gap-2.5 rounded-full bg-brand-orange hover:bg-brand-orangeHover text-white text-sm font-bold px-7 py-3 shadow-md transition-colors whitespace-nowrap flex-shrink-0 focus-visible:outline-2 focus-visible:outline-white focus-visible:outline-offset-2"
         >
           <span>{ctaLabel}</span>
           <Search className="h-4 w-4" strokeWidth={2.4} aria-hidden="true" />

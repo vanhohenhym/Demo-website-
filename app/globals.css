@@ -3,11 +3,11 @@
 @tailwind utilities;
 
 :root {
-  --background: #f2f4f8;
-  --foreground: #111827;
-  --brand-navy: #081621;
-  --brand-orange: #ef4a23;
-  --brand-blue: #3749bb;
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --brand-navy: #1e3a8a;
+  --brand-orange: #f97316;
+  --brand-blue: #2563eb;
 }
 
 body {
@@ -113,7 +113,7 @@ body {
 }
 
 .mobile-nav-popover::backdrop {
-  background: rgba(8, 22, 33, 0.55);
+  background: rgba(23, 37, 84, 0.55);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -145,8 +145,8 @@ body {
 .flash-sale-frame {
   border: 1.5px solid transparent;
   background:
-    linear-gradient(180deg, #eef0ff 0%, #e6eaff 100%) padding-box,
-    linear-gradient(125deg, #ef4a23 0%, #38bdf8 48%, #3749bb 100%) border-box;
+    linear-gradient(180deg, #f8fafc 0%, #eff6ff 100%) padding-box,
+    linear-gradient(125deg, #f97316 0%, #2563eb 52%, #1e3a8a 100%) border-box;
 }
 
 /* High contrast mode safeguards */

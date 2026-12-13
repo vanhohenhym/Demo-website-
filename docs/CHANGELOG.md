@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-12-14] - 60/30/10 Storefront Color System Refresh (`#2563EB` / `#F8FAFC` / `#F97316`)
+### Changed
+- **Design Tokens & Layout**: Unified the public storefront palette to 60% Primary Blue (`#2563EB`, `#1D4ED8`, `#1E3A8A`, `#172554`), 30% Light Gray (`#F8FAFC`, `#E2E8F0`), and 10% Tech Orange (`#F97316`, `#EA580C`) across `tailwind.config.ts`, `app/globals.css`, `components/layout/*`, `components/ui/*`, and `components/home/*` while leaving `/admin` untouched.
+- **Catalog & Product Detail Pages**: Replaced purple `bg-brand-badgePurple` Save badges with Tech Orange `bg-brand-orange text-white` in `components/catalog/ProductCard.tsx` and `app/product/[slug]/page.tsx`; moved product image stage backgrounds in `ProductCard.tsx` and `components/catalog/ProductImageGallery.tsx` to `bg-brand-grayBg`; updated `Add to PC Builder` and `Apply Price` CTAs to Tech Orange (`bg-brand-orange hover:bg-brand-orangeHover`); added `#F8FAFC` alternating spec table stripes and removed legacy hardcoded hex values (`#ef4a23`, `#6e2594`, `#3749bb`, `#244b7d`).
+- **Compare, PC Builder & Contact**: Switched `Choose` (`components/pc-builder/BuilderSlotRow.tsx`) and `Submit Message` (`components/contact/ContactForm.tsx`) primary CTAs to Tech Orange; updated `components/compare/CompareTable.tsx`, `CompareBar.tsx`, `CompatibilitySummary.tsx`, `PcBuilderClient.tsx`, `app/compare/page.tsx`, and `app/contact/page.tsx` to use `#F8FAFC` stages/stripes and 60/30/10 accents while keeping semantic green/red/amber strictly for stock availability, form alerts, and PC Builder compatibility status.
+- **Docs**: Updated design tokens in `docs/PROJECT.md` and recorded this entry in `docs/CHANGELOG.md`.
+
 ## [2026-12-14] - Homepage Hero Video Banner (`hero-gaming-setup.webm`)
 ### Added
 - `public/videos/hero-gaming-setup.webm`: Added 1.94 MB looping gaming desktop setup WebM video asset for the homepage hero section.

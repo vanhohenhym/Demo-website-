@@ -349,8 +349,8 @@ export function PcBuilderClient({
       </div>
 
       {/* 12 Component Slots List */}
-      <div className="bg-white rounded-lg border border-brand-border shadow-card divide-y divide-gray-100">
-        <div className="p-4 bg-gray-50 flex items-center justify-between text-xs font-bold text-gray-700">
+      <div className="bg-white rounded-lg border border-brand-border shadow-card divide-y divide-brand-border/60">
+        <div className="p-4 bg-brand-grayBg flex items-center justify-between text-xs font-bold text-brand-textMain">
           <span>Component Slot</span>
           <span className="no-print">Action</span>
         </div>

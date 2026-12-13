@@ -16,7 +16,7 @@ function EditorialLink({
   return (
     <Link
       href={href}
-      className="text-[#c83712] underline decoration-[#c83712]/55 underline-offset-2 transition-colors hover:text-brand-orange hover:decoration-brand-orange focus-visible:rounded-sm"
+      className="text-brand-blue underline decoration-brand-blue/55 underline-offset-2 transition-colors hover:text-brand-blueDark hover:decoration-brand-blueDark focus-visible:rounded-sm"
     >
       {children}
     </Link>
@@ -31,7 +31,7 @@ export function EditorialSeoSection({
   return (
     <section
       aria-labelledby="editorial-seo-heading"
-      className="space-y-6 pb-4 pt-2 text-[13px] leading-[1.75] text-[#1f2937]"
+      className="space-y-6 rounded-xl border border-brand-border/80 bg-brand-grayBg px-5 py-6 text-[13px] leading-[1.75] text-brand-textMuted sm:px-7 sm:py-7"
     >
       {/* Intro Block (Image 7 — Section 1) */}
       <div>
