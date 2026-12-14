@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-12-14] - Homepage Featured Products, New Arrival & Sale Offer Sections
+### Changed
+- `app/page.tsx`: Replaced the three `11.11` homepage bands with deduplicated **Featured Products** (prioritizing `getFeaturedProducts(12)`), **New Arrival** (newest-first by `createdAt` with reverse catalog order fallback), and **Sale Offer** (15 items prioritizing flash deals and discounted products) sections using evergreen City Computer Nabinagar copy.
+- `components/home/FlashSaleSection.tsx` & `components/home/MegaDealSection.tsx`: Updated default props (`posterBadge="FEATURED"`, `title="Sale Offer"`), added `id="sale-offer"` anchor on `MegaDealSection`, updated the ribbon banner emblem/title to `SALE` / `Sale Offer Deals`, and refreshed empty-state fallback copy to evergreen wording.
+
 ## [2026-12-14] - City Computer Nabinagar Branding, WebP Logo, Map Location & Phone
 ### Added
 - `public/images/city-computer-logo.webp`: Added lossless, high-resolution (`530×556`) WebP brand logo faithfully upscaled from the supplied City Computer artwork with zero visual alteration.

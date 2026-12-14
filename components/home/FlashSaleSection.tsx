@@ -218,7 +218,7 @@ export function FlashSaleSection({
   posterVariant = "blue",
   posterTitle,
   posterSubtitle,
-  posterBadge = "11.11 FLASH SALE",
+  posterBadge = "FEATURED",
 }: FlashSaleSectionProps) {
   const visibleProducts = products.slice(0, 4);
 
@@ -260,7 +260,7 @@ export function FlashSaleSection({
         ) : (
           <div className="flex flex-col items-center justify-center gap-2 rounded-lg border border-dashed border-brand-blue/30 bg-white/90 p-6 text-center sm:col-span-1 md:col-span-2 lg:col-span-4">
             <p className="text-sm font-semibold text-brand-textMain">
-              No flash sale deals are currently active.
+              No products are currently featured in this section.
             </p>
             <p className="text-xs text-brand-textMuted">
               Check our catalog for the latest hardware arrivals and everyday offers.

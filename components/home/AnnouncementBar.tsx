@@ -9,7 +9,7 @@ export interface AnnouncementBarProps {
 }
 
 const DEFAULT_ANNOUNCEMENT =
-  "Friday, 20 November — All our branches are open. Additionally, our online activities are open and operational. Explore 11.11 special deals and custom PC builds today.";
+  "Friday, 20 November — All our branches are open. Additionally, our online activities are open and operational. Explore our latest Sale Offers, New Arrivals, and custom PC builds today.";
 
 export function AnnouncementBar({
   message = DEFAULT_ANNOUNCEMENT,

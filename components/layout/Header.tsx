@@ -107,11 +107,11 @@ export function Header() {
                   <span className="font-semibold text-white">Offers</span>
                 </Link>
                 <Link
-                  href="/category/gaming"
+                  href="/#sale-offer"
                   className="flex flex-col items-center gap-1 rounded-control bg-white/5 hover:bg-white/10 p-2.5 text-center transition-colors"
                 >
                   <Zap className="h-4 w-4 text-brand-orange fill-brand-orange" aria-hidden="true" />
-                  <span className="font-semibold text-white">11.11</span>
+                  <span className="font-semibold text-white">Sale Offer</span>
                 </Link>
                 <Link
                   href="/contact"
@@ -227,7 +227,7 @@ export function Header() {
             </Link>
 
             <Link
-              href="/category/gaming"
+              href="/#sale-offer"
               className="hidden sm:flex items-center gap-2.5 group rounded-control py-1"
             >
               <Zap
@@ -236,11 +236,11 @@ export function Header() {
               />
               <div className="hidden xl:flex flex-col leading-tight">
                 <span className="text-[14px] font-semibold text-white group-hover:text-orange-200 transition-colors">
-                  11.11
+                  Sale Offer
                 </span>
                 <span className="text-[11px] text-blue-100">Special Deals</span>
               </div>
-              <span className="sr-only xl:hidden">11.11 — Special Deals</span>
+              <span className="sr-only xl:hidden">Sale Offer — Special Deals</span>
             </Link>
 
             <Link

@@ -18,67 +18,70 @@ export default async function HomePage() {
     process.env.NEXT_PUBLIC_MEGA_DEAL_END_ISO?.trim() ||
     DEFAULT_MEGA_DEAL_END_ISO;
   const adapter = getCmsAdapter();
-  const [flashDeals, allProducts] = await Promise.all([
+  const [featuredPool, flashDeals, allProducts] = await Promise.all([
+    adapter.getFeaturedProducts(12),
     adapter.getFlashDeals(),
     adapter.getAllProducts(),
   ]);
 
-  let featuredFallback: Awaited<ReturnType<typeof adapter.getFeaturedProducts>> | null = null;
-  const getFeaturedFallback = async () => {
-    if (featuredFallback === null) {
-      featuredFallback = await adapter.getFeaturedProducts(8);
-    }
-    return featuredFallback;
-  };
-
-  let primaryFlashProducts = flashDeals.slice(0, 4);
-  if (primaryFlashProducts.length < 4) {
-    const featured = await getFeaturedFallback();
-    const seenPrimary = new Set(primaryFlashProducts.map((item) => item.id));
-    for (const item of featured) {
-      if (!seenPrimary.has(item.id) && primaryFlashProducts.length < 4) {
-        primaryFlashProducts = [...primaryFlashProducts, item];
-        seenPrimary.add(item.id);
-      }
+  // Band 1 — Featured Products (4 items): prioritize featured items, falling back to allProducts.
+  const featuredProducts: typeof allProducts = [];
+  const seenFeatured = new Set<string>();
+  for (const item of [...featuredPool, ...allProducts]) {
+    if (!seenFeatured.has(item.id) && featuredProducts.length < 4) {
+      featuredProducts.push(item);
+      seenFeatured.add(item.id);
     }
   }
 
-  const primaryIds = new Set(primaryFlashProducts.map((item) => item.id));
-  let secondaryFlashProducts = flashDeals
-    .slice(4)
-    .filter((item) => !primaryIds.has(item.id))
-    .slice(0, 4);
-  if (secondaryFlashProducts.length < 4) {
-    const featured = await getFeaturedFallback();
-    const seenSecondary = new Set([
-      ...primaryIds,
-      ...secondaryFlashProducts.map((item) => item.id),
-    ]);
-    for (const item of featured) {
-      if (!seenSecondary.has(item.id) && secondaryFlashProducts.length < 4) {
-        secondaryFlashProducts = [...secondaryFlashProducts, item];
-        seenSecondary.add(item.id);
+  // Band 2 — New Arrival (4 items): newest-first by createdAt (falling back to reverse catalog order),
+  // excluding IDs already shown in Band 1.
+  const indexedNewArrivalPool = allProducts
+    .map((product, index) => {
+      const parsed = product.createdAt ? Date.parse(product.createdAt) : Number.NaN;
+      return {
+        product,
+        index,
+        timestamp: Number.isFinite(parsed) ? parsed : -Infinity,
+      };
+    })
+    .filter(({ product }) => !seenFeatured.has(product.id))
+    .sort((a, b) => {
+      if (a.timestamp !== b.timestamp) {
+        return b.timestamp - a.timestamp;
       }
+      return b.index - a.index;
+    });
+
+  const newArrivalProducts: typeof allProducts = [];
+  const seenNewArrival = new Set<string>();
+  for (const { product } of indexedNewArrivalPool) {
+    if (!seenNewArrival.has(product.id) && newArrivalProducts.length < 4) {
+      newArrivalProducts.push(product);
+      seenNewArrival.add(product.id);
     }
   }
 
-  // Mini-Phase 6 (Image 6): 15 live CMS products (3 full 5-col rows) for Mega Deal,
-  // prioritizing remaining flash deals then other catalog items not shown in Bands 1–2.
-  const usedInFlashBands = new Set([
-    ...primaryIds,
-    ...secondaryFlashProducts.map((item) => item.id),
-  ]);
-  const unusedMegaPool = [
-    ...flashDeals.filter((item) => !usedInFlashBands.has(item.id)),
-    ...allProducts.filter((item) => !usedInFlashBands.has(item.id)),
+  // Band 3 — Sale Offer (15 items, 3 full 5-col rows): prioritize flash deals & discounted items,
+  // excluding IDs already shown in Bands 1–2, falling back to remaining catalog items.
+  const usedInUpperBands = new Set([...seenFeatured, ...seenNewArrival]);
+  const discountedProducts = allProducts.filter(
+    (p) =>
+      typeof p.price === "number" &&
+      typeof p.salePrice === "number" &&
+      p.salePrice < p.price
+  );
+  const saleOfferPool = [
+    ...flashDeals.filter((item) => !usedInUpperBands.has(item.id)),
+    ...discountedProducts.filter((item) => !usedInUpperBands.has(item.id)),
+    ...allProducts.filter((item) => !usedInUpperBands.has(item.id)),
   ];
-  const megaDealPool = unusedMegaPool.length > 0 ? unusedMegaPool : allProducts;
-  const seenMega = new Set<string>();
-  const megaDealProducts: typeof allProducts = [];
-  for (const item of megaDealPool) {
-    if (!seenMega.has(item.id) && megaDealProducts.length < 15) {
-      megaDealProducts.push(item);
-      seenMega.add(item.id);
+  const seenSaleOffer = new Set<string>();
+  const saleOfferProducts: typeof allProducts = [];
+  for (const item of saleOfferPool) {
+    if (!seenSaleOffer.has(item.id) && saleOfferProducts.length < 15) {
+      saleOfferProducts.push(item);
+      seenSaleOffer.add(item.id);
     }
   }
 
@@ -89,52 +92,54 @@ export default async function HomePage() {
         City Computer Nabinagar - Leading Computer, Laptop &amp; Electronics Retail &amp; Online Shop in Bangladesh
       </h1>
 
-      {/* Phase 3 — Mini-Phase 1 (Image 1): Hero Grid, Announcement Bar & Quick Service Cards */}
+      {/* Hero Grid, Announcement Bar & Quick Service Cards */}
       <div className="space-y-5">
         <HeroSection />
         <AnnouncementBar />
         <QuickServiceBar />
       </div>
 
-      {/* Phase 3 — Mini-Phase 2 (Image 2): Featured Category Grid & 20+ Physical Stores Banner */}
+      {/* Featured Category Grid & Store Locator Banner */}
       <div className="space-y-8">
         <FeaturedCategories />
         <StoreLocatorBanner />
       </div>
 
-      {/* Phase 3 — Mini-Phase 3 (Image 3): Primary 11.11 Flash Sale Band */}
+      {/* Band 1: Featured Products */}
       <FlashSaleSection
-        title="11.11 | Flash Sale"
-        subtitle="Enjoy Discount on Top PC Components & Hardware!"
-        showAllHref="/category/motherboard"
-        products={primaryFlashProducts}
+        title="Featured Products"
+        subtitle="Handpicked Top-Rated PC Components & Hardware"
+        showAllHref="/category/component"
+        products={featuredProducts}
         posterVariant="blue"
-        posterTitle="Best Flash Deals"
-        posterSubtitle="Limited-Time 11.11 Discounts on Genuine Tech"
-        posterBadge="11.11 | FLASH SALE"
+        posterTitle="Featured Products"
+        posterSubtitle="Top-Rated Genuine Tech & Hardware"
+        posterBadge="FEATURED PICKS"
       />
 
-      {/* Phase 3 — Mini-Phase 4 (Image 4): Secondary 11.11 Flash Sale Band */}
+      {/* Band 2: New Arrival */}
       <FlashSaleSection
-        title="11.11 | Peripherals & Upgrade Flash Sale"
-        subtitle="Enjoy Discount on Power, Cooling, Storage & Gaming Gear!"
-        showAllHref="/category/monitor"
-        products={secondaryFlashProducts}
+        title="New Arrival"
+        subtitle="Just Landed — Latest Tech, Peripherals & Upgrades"
+        showAllHref="/category/gaming"
+        products={newArrivalProducts}
         posterVariant="orange"
-        posterTitle="Gaming & Tech Deals"
-        posterSubtitle="Save Big on Everyday PC & Lifestyle Upgrades"
-        posterBadge="11.11 | FLASH SALE"
+        posterTitle="Explore New Gear"
+        posterSubtitle="Freshly Stocked PC Gear & Upgrades"
+        posterBadge="NEW ARRIVAL"
       />
 
-      {/* Phase 3 — Mini-Phases 5–7 (Images 5–7): 11.11 Mega Deal Header, Ribbon, 3×5 Grid & Show All CTA */}
+      {/* Band 3: Sale Offer */}
       <MegaDealSection
-        products={megaDealProducts}
+        title="Sale Offer"
+        subtitle="Enjoy Exciting Discounts on Your Desired Products!"
+        products={saleOfferProducts}
         targetDateIso={megaDealTargetIso}
         showAllHref="/category/component"
         showAllLabel="Show all"
       />
 
-      {/* Phase 3 — Mini-Phases 7–9 (Images 7–9): Full Editorial SEO Intro, Body & Closing Sections */}
+      {/* Editorial SEO Intro, Body & Closing Sections */}
       <EditorialSeoSection includeMiddleSections includeClosingSection />
     </div>
   );

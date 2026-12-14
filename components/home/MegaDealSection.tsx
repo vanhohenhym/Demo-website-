@@ -5,6 +5,7 @@ import { ProductCard } from "@/components/catalog/ProductCard";
 import { MegaDealCountdown } from "@/components/home/MegaDealCountdown";
 
 export interface MegaDealSectionProps {
+  id?: string;
   title?: string;
   subtitle?: string;
   targetDateIso?: string;
@@ -33,11 +34,11 @@ function MegaDealRibbonBanner() {
             </span>
           </div>
 
-          {/* Center 11.11 Emblem + Lightning Bolt + Festival Title */}
+          {/* Center Sale Emblem + Lightning Bolt + Offer Title */}
           <div className="flex flex-wrap items-center justify-center gap-3 text-center">
             <div className="relative inline-flex items-center gap-1.5">
               <span className="text-2xl font-black leading-none tracking-tight text-white drop-shadow-sm tabular-nums sm:text-3xl">
-                11.11
+                SALE
               </span>
               <svg
                 viewBox="0 0 20 24"
@@ -57,7 +58,7 @@ function MegaDealRibbonBanner() {
 
             <div className="text-center sm:text-left">
               <span className="block text-sm font-extrabold leading-tight tracking-tight text-white sm:text-base">
-                Mega Savings Festival
+                Sale Offer Deals
               </span>
               <span className="block text-[11px] font-medium text-blue-100">
                 Genuine Tech &amp; Official Warranty
@@ -87,15 +88,19 @@ function MegaDealRibbonBanner() {
 }
 
 export function MegaDealSection({
-  title = "11.11 Mega Deal",
-  subtitle = "Enjoy Exciting Discounts on your desired Products!",
+  id = "sale-offer",
+  title = "Sale Offer",
+  subtitle = "Enjoy Exciting Discounts on Your Desired Products!",
   targetDateIso,
   products,
   showAllHref,
   showAllLabel = "Show all",
 }: MegaDealSectionProps) {
   return (
-    <section className="flash-sale-frame rounded-2xl p-4 shadow-card sm:p-5">
+    <section
+      id={id}
+      className="flash-sale-frame rounded-2xl p-4 shadow-card sm:p-5"
+    >
       {/* Header Row: Title/Subtitle Left, Live Countdown Right */}
       <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
@@ -123,7 +128,7 @@ export function MegaDealSection({
       ) : (
         <div className="flex flex-col items-center justify-center gap-2 rounded-lg border border-dashed border-brand-blue/30 bg-white/90 p-8 text-center">
           <p className="text-sm font-semibold text-brand-textMain">
-            No Mega Deal items are currently available.
+            No sale offer items are currently available.
           </p>
           <p className="text-xs text-brand-textMuted">
             Explore our categories for the latest hardware arrivals and offers.
