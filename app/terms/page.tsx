@@ -7,7 +7,7 @@ import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 export const metadata: Metadata = constructMetadata({
   title: "Terms and Conditions",
   description:
-    "Review Star Tech official terms of service, pricing, warranty coverage, delivery, refund, EMI, Star Points, and PC Builder terms.",
+    "Review City Computer Nabinagar official terms of service, pricing, warranty coverage, delivery, refund, EMI, and PC Builder terms.",
   path: "/terms",
   canonicalPath: "/terms",
 });
@@ -39,7 +39,7 @@ export default function TermsPage() {
             Terms &amp; Conditions
           </h1>
           <p className="text-xs text-brand-textMuted">
-            Welcome to Star Tech. By browsing this website, configuring a custom build, or placing an
+            Welcome to City Computer Nabinagar. By browsing this website, configuring a custom build, or placing an
             order, you agree to the pricing, warranty, delivery, and service guidelines below.
           </p>
 
@@ -64,7 +64,7 @@ export default function TermsPage() {
             Product prices, specifications, and availability statuses are synchronized from our connected
             CMS catalog. Because hardware supply and currency rates fluctuate, prices and stock levels
             are subject to change without prior notice. Items marked &ldquo;Call for price&rdquo; or out
-            of stock require confirmation with our hotline (16793) before order dispatch.
+            of stock require confirmation with our hotline (01818-149011) before order dispatch.
           </p>
         </section>
 
@@ -73,7 +73,7 @@ export default function TermsPage() {
             2. Official Manufacturer Warranty
           </h2>
           <p>
-            Products sold through Star Tech carry official manufacturer or authorized importer warranty
+            Products sold through City Computer Nabinagar carry official manufacturer or authorized importer warranty
             coverage as indicated on each product listing. Warranty service requires the original
             invoice and intact serial/warranty stickers. Physical impact, liquid ingress, burn marks,
             or unauthorized hardware tampering void warranty eligibility.

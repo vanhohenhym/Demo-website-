@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-export const SITE_NAME = "Star Tech Demo";
+export const SITE_NAME = "City Computer Nabinagar";
 export const DEFAULT_DESCRIPTION =
   "Leading Computer, Laptop & Electronics Retail & Online Shop. High-performance PCs, components, and gadgets.";
 

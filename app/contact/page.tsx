@@ -8,7 +8,7 @@ import { ContactForm } from "@/components/contact/ContactForm";
 export const metadata: Metadata = constructMetadata({
   title: "Contact Us",
   description:
-    "Contact Star Tech customer care for product inquiries, warranty support, store locations, and custom PC consultation.",
+    "Contact City Computer Nabinagar customer care for product inquiries, warranty support, store location, and custom PC consultation.",
   path: "/contact",
   canonicalPath: "/contact",
 });
@@ -19,43 +19,17 @@ interface BranchLocation {
   address: string;
   hours: string;
   services: string;
+  mapUrl?: string;
 }
 
 const BRANCH_LOCATIONS: readonly BranchLocation[] = [
   {
-    name: "Dhaka — IDB Bhaban",
-    city: "Dhaka",
-    address: "BCS Computer City, IDB Bhaban, Agargaon, Sher-e-Bangla Nagar, Dhaka 1207",
-    hours: "Sat – Thu: 10:00 AM – 8:00 PM (Friday Closed)",
-    services: "Sales, Custom PC Assembly & Warranty Desk",
-  },
-  {
-    name: "Dhaka — Multiplan Centre",
-    city: "Dhaka",
-    address: "Level 6, ECS Computer City, Multiplan Centre, New Elephant Road, Dhaka 1205",
-    hours: "Wed – Mon: 10:00 AM – 8:00 PM (Tuesday Closed)",
-    services: "Sales, Pickup Counter & Component Consultation",
-  },
-  {
-    name: "Dhaka — Uttara",
-    city: "Dhaka",
-    address: "House 15, Sonargaon Janapath, Sector 7, Uttara, Dhaka 1230",
-    hours: "Sat – Thu: 10:00 AM – 8:00 PM (Friday Closed)",
-    services: "Retail Showroom & Express Pickup",
-  },
-  {
-    name: "Chattogram — Agrabad",
-    city: "Chattogram",
-    address: "Agrabad Commercial Area, Sheikh Mujib Road, Chattogram 4100",
-    hours: "Sat – Thu: 10:00 AM – 8:00 PM (Friday Closed)",
-    services: "Regional Sales & After-Sales Support",
-  },
-  {
-    name: "Rajshahi — Shaheb Bazar",
-    city: "Rajshahi",
-    address: "Alupatti More, Shaheb Bazar, Boalia, Rajshahi 6100",
-    hours: "Sat – Thu: 10:00 AM – 8:00 PM (Friday Closed)",
-    services: "Retail Showroom & Order Collection",
+    name: "City Computer Nabinagar — Main Showroom",
+    city: "Nabinagar, Savar",
+    address: "Nabinagar, Savar, Dhaka, Bangladesh",
+    hours: "Sat – Thu: 9:00 AM – 8:00 PM",
+    services: "Sales, Custom PC Assembly, Upgrades & Official Warranty Support",
+    mapUrl: "https://share.google/lW1dRTzl4SEHZahKz",
   },
 ] as const;
 
@@ -80,16 +54,24 @@ export default function ContactPage() {
               <Phone className="h-4 w-4" aria-hidden="true" />
             </div>
             <h2 className="font-bold text-sm text-brand-textMain">Call Center</h2>
-            <p className="text-brand-textMuted">Dial 16793 (9 AM - 8 PM)</p>
-            <p className="text-brand-textMuted">Hotline: +880 9678002003</p>
+            <p className="text-brand-textMuted">
+              Hotline:{" "}
+              <a
+                href="tel:+8801818149011"
+                className="font-semibold text-brand-orange hover:underline tabular-nums"
+              >
+                01818-149011
+              </a>
+            </p>
+            <p className="text-brand-textMuted">Hours: 9 AM - 8 PM</p>
           </div>
 
           <div className="bg-white p-5 rounded-lg border border-brand-border shadow-card text-xs space-y-2">
             <div className="h-9 w-9 rounded-full bg-brand-blue/10 text-brand-blue flex items-center justify-center">
               <Mail className="h-4 w-4" aria-hidden="true" />
             </div>
-            <h2 className="font-bold text-sm text-brand-textMain">Email Support</h2>
-            <p className="text-brand-textMuted">webteam@startechbd.com</p>
+            <h2 className="font-bold text-sm text-brand-textMain">Customer Support</h2>
+            <p className="text-brand-textMuted">City Computer Nabinagar</p>
             <p className="text-brand-textMuted">Response time: within 24 hours</p>
           </div>
 
@@ -97,10 +79,18 @@ export default function ContactPage() {
             <div className="h-9 w-9 rounded-full bg-brand-navy/10 text-brand-navy flex items-center justify-center">
               <MapPin className="h-4 w-4" aria-hidden="true" />
             </div>
-            <h2 className="font-bold text-sm text-brand-textMain">Corporate Office</h2>
+            <h2 className="font-bold text-sm text-brand-textMain">Store Location</h2>
             <p className="text-brand-textMuted leading-relaxed">
-              28 Kazi Nazrul Islam Ave, Navana Zohura Square, Dhaka 1000, Bangladesh
+              City Computer Nabinagar — Nabinagar, Savar, Dhaka, Bangladesh
             </p>
+            <a
+              href="https://share.google/lW1dRTzl4SEHZahKz"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center font-semibold text-brand-blue hover:text-brand-orange hover:underline"
+            >
+              Open in Google Maps →
+            </a>
           </div>
         </div>
 
@@ -151,6 +141,16 @@ export default function ContactPage() {
               <p className="text-[11px] font-medium text-brand-textMain pt-1 border-t border-brand-border/70">
                 {branch.services}
               </p>
+              {branch.mapUrl ? (
+                <a
+                  href={branch.mapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center font-semibold text-brand-orange hover:underline"
+                >
+                  Open Store on Google Maps →
+                </a>
+              ) : null}
             </article>
           ))}
         </div>

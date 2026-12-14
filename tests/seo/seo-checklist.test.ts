@@ -261,7 +261,7 @@ describe("SEO checklist & production readiness", () => {
       assert.equal(schema["@type"], "Organization");
       assert.equal(schema.name, SITE_NAME);
       assert.equal(schema.url, BASE_URL);
-      assert.equal(schema.logo, `${BASE_URL}/opengraph-image`);
+      assert.equal(schema.logo, `${BASE_URL}/images/city-computer-logo.webp`);
       assert.ok(Array.isArray(schema.contactPoint) && schema.contactPoint.length > 0);
       assert.ok(Array.isArray(schema.sameAs) && schema.sameAs.length > 0);
     });

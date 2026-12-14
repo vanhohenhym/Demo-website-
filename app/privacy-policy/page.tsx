@@ -8,7 +8,7 @@ import { CookieSettingsButton } from "@/components/analytics/CookieSettingsButto
 export const metadata: Metadata = constructMetadata({
   title: "Privacy Policy",
   description:
-    "Learn how Star Tech collects, stores, and protects personal data, browser storage keys, and analytics cookie preferences.",
+    "Learn how City Computer Nabinagar collects, stores, and protects personal data, browser storage keys, and analytics cookie preferences.",
   path: "/privacy-policy",
   canonicalPath: "/privacy-policy",
 });
@@ -59,7 +59,7 @@ export default function PrivacyPolicyPage() {
             Privacy Policy
           </h1>
           <p className="text-xs text-brand-textMuted">
-            Last updated: November 2026. This policy explains what information Star Tech collects,
+            Last updated: December 2026. This policy explains what information City Computer Nabinagar collects,
             how browser storage and cookies work, and how you control your privacy choices.
           </p>
         </header>

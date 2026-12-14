@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Star Tech Demo - Computer & Electronics Store";
+export const alt = "City Computer Nabinagar - Computer & Electronics Store";
 export const size = {
   width: 1200,
   height: 630,
@@ -25,19 +25,19 @@ export default async function Image() {
           padding: "40px",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", marginBottom: 24 }}>
-          <span style={{ fontSize: 72, fontWeight: 900, letterSpacing: 2 }}>
-            STAR
+        <div style={{ display: "flex", alignItems: "center", gap: 16, marginBottom: 24 }}>
+          <span style={{ fontSize: 64, fontWeight: 900, letterSpacing: 2 }}>
+            CITY COMPUTER
           </span>
           <span
             style={{
-              fontSize: 72,
+              fontSize: 64,
               fontWeight: 900,
               color: "#F97316",
               letterSpacing: 2,
             }}
           >
-            TECH
+            NABINAGAR
           </span>
         </div>
         <div

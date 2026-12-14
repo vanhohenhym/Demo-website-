@@ -42,7 +42,7 @@ export function Footer() {
             </h2>
             <div className="space-y-3.5">
               <a
-                href="tel:16793"
+                href="tel:+8801818149011"
                 className="flex items-center gap-4 rounded-full border border-white/15 bg-brand-navydark/60 px-5 py-3 transition-colors hover:border-brand-orange/80 hover:bg-brand-navydark"
               >
                 <Phone
@@ -57,13 +57,15 @@ export function Footer() {
                 <span className="flex flex-col leading-tight">
                   <span className="text-[11px] text-blue-200">9 AM - 8 PM</span>
                   <span className="mt-0.5 text-base font-bold text-brand-orange tabular-nums">
-                    16793
+                    01818-149011
                   </span>
                 </span>
               </a>
 
-              <Link
-                href="/contact"
+              <a
+                href="https://share.google/lW1dRTzl4SEHZahKz"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center gap-4 rounded-full border border-white/15 bg-brand-navydark/60 px-5 py-3 transition-colors hover:border-brand-orange/80 hover:bg-brand-navydark"
               >
                 <MapPin
@@ -78,10 +80,10 @@ export function Footer() {
                 <span className="flex flex-col leading-tight">
                   <span className="text-[11px] text-blue-200">Store Locator</span>
                   <span className="mt-0.5 text-base font-bold text-brand-orange">
-                    Find Our Stores
+                    Find Our Store
                   </span>
                 </span>
-              </Link>
+              </a>
             </div>
           </div>
 
@@ -118,18 +120,28 @@ export function Footer() {
             </h2>
             <address className="space-y-2.5 not-italic leading-relaxed">
               <p className="text-[13px] font-semibold text-white">
-                Star Tech Ltd
+                City Computer Nabinagar
               </p>
               <p className="text-[13px] text-blue-200">
-                Head Office: 28 Kazi Nazrul Islam Ave, Navana Zohura Square, Dhaka 1000
+                Nabinagar, Savar, Dhaka, Bangladesh
+              </p>
+              <p className="text-[13px]">
+                <a
+                  href="https://share.google/lW1dRTzl4SEHZahKz"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-brand-orange underline-offset-2 hover:underline"
+                >
+                  View Store on Google Maps →
+                </a>
               </p>
               <div className="pt-0.5">
-                <p className="text-[12px] text-blue-100">Email:</p>
+                <p className="text-[12px] text-blue-100">Phone:</p>
                 <a
-                  href="mailto:webteam@startechbd.com"
-                  className="text-[13px] text-brand-orange underline-offset-2 hover:underline"
+                  href="tel:+8801818149011"
+                  className="text-[13px] text-brand-orange underline-offset-2 hover:underline tabular-nums"
                 >
-                  webteam@startechbd.com
+                  01818-149011
                 </a>
               </div>
             </address>
@@ -141,7 +153,7 @@ export function Footer() {
           {/* App Download Badges */}
           <div className="flex flex-wrap items-center justify-center gap-3 md:justify-start">
             <span className="text-xs text-blue-100">
-              Experience Star Tech App on your mobile:
+              Experience City Computer Nabinagar on your mobile:
             </span>
 
             <a
@@ -207,7 +219,7 @@ export function Footer() {
               href="https://www.whatsapp.com"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Star Tech on WhatsApp"
+              aria-label="City Computer Nabinagar on WhatsApp"
               className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-navydark/80 text-white transition-colors hover:bg-brand-orange"
             >
               <svg
@@ -225,7 +237,7 @@ export function Footer() {
               href="https://www.facebook.com"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Star Tech on Facebook"
+              aria-label="City Computer Nabinagar on Facebook"
               className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-navydark/80 text-white transition-colors hover:bg-brand-orange"
             >
               <svg
@@ -243,7 +255,7 @@ export function Footer() {
               href="https://www.youtube.com"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Star Tech on YouTube"
+              aria-label="City Computer Nabinagar on YouTube"
               className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-navydark/80 text-white transition-colors hover:bg-brand-orange"
             >
               <svg
@@ -261,7 +273,7 @@ export function Footer() {
               href="https://www.instagram.com"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Star Tech on Instagram"
+              aria-label="City Computer Nabinagar on Instagram"
               className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-navydark/80 text-white transition-colors hover:bg-brand-orange"
             >
               <svg
@@ -287,7 +299,7 @@ export function Footer() {
       </div>
       <div className="w-full bg-brand-navydark border-t border-white/10">
         <div className="mx-auto max-w-site px-4 flex flex-col items-center justify-between gap-2 py-4 text-[11px] text-blue-200 sm:flex-row">
-          <p>&copy; 2026 Star Tech Ltd | All rights reserved</p>
+          <p>&copy; 2026 City Computer Nabinagar | All rights reserved</p>
           <div className="flex items-center gap-4">
             <Link
               href="/admin"
@@ -296,7 +308,7 @@ export function Footer() {
               CMS Admin
             </Link>
             <CookieSettingsButton className="text-[11px] text-blue-100 underline-offset-2 transition-colors hover:text-brand-orange hover:underline" />
-            <p>Powered By: Star Tech</p>
+            <p>Powered By: City Computer Nabinagar</p>
           </div>
         </div>
       </div>

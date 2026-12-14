@@ -230,7 +230,7 @@ export function ContactForm() {
       setStatusMsg(
         typeof data.message === "string" && data.message.trim().length > 0
           ? data.message
-          : "Thank you for contacting Star Tech! We have received your inquiry."
+          : "Thank you for contacting City Computer Nabinagar! We have received your inquiry."
       );
       setFormData(INITIAL_VALUES);
       setTouched({});
@@ -241,7 +241,7 @@ export function ContactForm() {
     } catch {
       setStatus("error");
       setStatusMsg(
-        "Unable to send your message right now. Please check your connection and try again, or call 16793."
+        "Unable to send your message right now. Please check your connection and try again, or call 01818-149011."
       );
     }
   };

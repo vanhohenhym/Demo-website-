@@ -10,11 +10,15 @@ export interface StoreLocatorBannerProps {
 }
 
 export function StoreLocatorBanner({
-  heading = "20+ Physical Stores",
-  subtitle = "Visit Our Store & Get Your Desired IT Product!",
+  heading = "Visit City Computer Nabinagar",
+  subtitle = "Find our showroom on Google Maps & get your desired IT products!",
   ctaLabel = "Find Our Store",
-  href = "/contact",
+  href = "https://share.google/lW1dRTzl4SEHZahKz",
 }: StoreLocatorBannerProps) {
+  const isExternal = /^https?:\/\//i.test(href);
+  const ctaClassName =
+    "inline-flex items-center justify-center gap-2.5 rounded-full bg-brand-orange hover:bg-brand-orangeHover text-white text-sm font-bold px-7 py-3 shadow-md transition-colors whitespace-nowrap flex-shrink-0 focus-visible:outline-2 focus-visible:outline-white focus-visible:outline-offset-2";
+
   return (
     <section className="w-full rounded-xl overflow-hidden bg-gradient-to-r from-brand-blue via-brand-blueDark to-brand-navy text-white shadow-card">
       <div className="px-6 sm:px-9 py-6 sm:py-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
@@ -39,13 +43,22 @@ export function StoreLocatorBanner({
           </div>
         </div>
 
-        <Link
-          href={href}
-          className="inline-flex items-center justify-center gap-2.5 rounded-full bg-brand-orange hover:bg-brand-orangeHover text-white text-sm font-bold px-7 py-3 shadow-md transition-colors whitespace-nowrap flex-shrink-0 focus-visible:outline-2 focus-visible:outline-white focus-visible:outline-offset-2"
-        >
-          <span>{ctaLabel}</span>
-          <Search className="h-4 w-4" strokeWidth={2.4} aria-hidden="true" />
-        </Link>
+        {isExternal ? (
+          <a
+            href={href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={ctaClassName}
+          >
+            <span>{ctaLabel}</span>
+            <Search className="h-4 w-4" strokeWidth={2.4} aria-hidden="true" />
+          </a>
+        ) : (
+          <Link href={href} className={ctaClassName}>
+            <span>{ctaLabel}</span>
+            <Search className="h-4 w-4" strokeWidth={2.4} aria-hidden="true" />
+          </Link>
+        )}
       </div>
     </section>
   );

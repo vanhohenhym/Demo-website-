@@ -794,7 +794,7 @@ describe("handleContactRequest", () => {
     assert.equal(failRes.status, 502);
     assert.equal(
       failRes.body.error,
-      "We could not deliver your message right now. Please try again shortly or call 16793."
+      "We could not deliver your message right now. Please try again shortly or call 01818-149011."
     );
   });
 });

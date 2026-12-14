@@ -96,7 +96,7 @@ export async function handleContactRequest(
           success: true,
           deliveryMode: "demo",
           message:
-            "Thank you for contacting Star Tech! Your inquiry has been received (demo mode — configure RESEND_API_KEY or SMTP_HOST to send live emails).",
+            "Thank you for contacting City Computer Nabinagar! Your inquiry has been received (demo mode — configure RESEND_API_KEY or SMTP_HOST to send live emails).",
         },
       };
     }
@@ -107,7 +107,7 @@ export async function handleContactRequest(
         success: true,
         deliveryMode: result.provider,
         message:
-          "Thank you for contacting Star Tech! Your message has been sent and our team will respond within 24 hours.",
+          "Thank you for contacting City Computer Nabinagar! Your message has been sent and our team will respond within 24 hours.",
       },
     };
   } catch {
@@ -115,7 +115,7 @@ export async function handleContactRequest(
       status: 502,
       body: {
         error:
-          "We could not deliver your message right now. Please try again shortly or call 16793.",
+          "We could not deliver your message right now. Please try again shortly or call 01818-149011.",
       },
     };
   }

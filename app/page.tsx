@@ -86,7 +86,7 @@ export default async function HomePage() {
     <div className="space-y-9">
       {/* Exactly ONE h1 on the page */}
       <h1 className="sr-only">
-        Star Tech - Leading Computer, Laptop &amp; Electronics Retail &amp; Online Shop in Bangladesh
+        City Computer Nabinagar - Leading Computer, Laptop &amp; Electronics Retail &amp; Online Shop in Bangladesh
       </h1>
 
       {/* Phase 3 — Mini-Phase 1 (Image 1): Hero Grid, Announcement Bar & Quick Service Cards */}

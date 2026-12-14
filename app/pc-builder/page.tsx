@@ -24,7 +24,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = constructMetadata({
   title: "PC Builder - Build Your Own Custom Computer",
   description:
-    "Build your custom desktop PC with automated compatibility checks, wattage calculator, and real-time pricing from Star Tech.",
+    "Build your custom desktop PC with automated compatibility checks, wattage calculator, and real-time pricing from City Computer Nabinagar.",
   path: "/pc-builder",
   canonicalPath: "/pc-builder",
 });

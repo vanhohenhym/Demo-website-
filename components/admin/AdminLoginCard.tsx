@@ -68,7 +68,7 @@ export function AdminLoginCard({
             </div>
             <div>
               <h1 className="text-lg font-bold tracking-tight">
-                Star Tech Custom CMS
+                City Computer Nabinagar CMS
               </h1>
               <p className="text-xs text-slate-300">
                 Sign in to manage catalog products, specs, media &amp; categories

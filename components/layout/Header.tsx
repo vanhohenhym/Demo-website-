@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import Link from "next/link";
 import {
   Search,
@@ -34,96 +35,29 @@ export const CATEGORIES = [
   { name: "Lifestyle", slug: "lifestyle" },
 ] as const;
 
-function StarTechLogo() {
+function CityComputerLogo() {
   return (
-    <svg
-      viewBox="0 0 156 54"
-      className="h-10 sm:h-11 w-auto flex-shrink-0"
-      aria-hidden="true"
-      focusable="false"
-    >
-      <defs>
-        <linearGradient id="st-ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#ffffff" />
-          <stop offset="55%" stopColor="#bfdbfe" />
-          <stop offset="100%" stopColor="#f97316" />
-        </linearGradient>
-        <linearGradient id="st-star-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stopColor="#fde68a" />
-          <stop offset="50%" stopColor="#fb923c" />
-          <stop offset="100%" stopColor="#f97316" />
-        </linearGradient>
-        <linearGradient id="st-tech-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stopColor="#ffffff" />
-          <stop offset="100%" stopColor="#dbeafe" />
-        </linearGradient>
-      </defs>
-
-      {/* Orbital elliptical sweep */}
-      <path
-        d="M 18 39 C 8 44, 16 49, 54 49 C 98 49, 144 40, 146 25 C 148 11, 118 4, 80 7"
-        fill="none"
-        stroke="url(#st-ring-grad)"
-        strokeWidth="2.4"
-        strokeLinecap="round"
-        opacity="0.92"
-      />
-      <path
-        d="M 28 11 C 46 3, 94 2, 126 11"
-        fill="none"
-        stroke="#bfdbfe"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-        opacity="0.8"
-      />
-
-      {/* Crisp geometric 4-point star spark */}
-      <path
-        d="M 134 10 L 136 14 L 140 16 L 136 18 L 134 22 L 132 18 L 128 16 L 132 14 Z"
-        fill="#fde68a"
-      />
-
-      {/* STAR wordmark */}
-      <text
-        x="8"
-        y="28"
-        fill="url(#st-star-grad)"
-        fontFamily="system-ui, -apple-system, Segoe UI, sans-serif"
-        fontWeight="900"
-        fontStyle="italic"
-        fontSize="22"
-        letterSpacing="1.2"
-      >
-        STAR
-      </text>
-
-      {/* TECH wordmark */}
-      <text
-        x="68"
-        y="40"
-        fill="url(#st-tech-grad)"
-        fontFamily="system-ui, -apple-system, Segoe UI, sans-serif"
-        fontWeight="900"
-        fontStyle="italic"
-        fontSize="17"
-        letterSpacing="1.1"
-      >
-        TECH
-      </text>
-
-      {/* Subtle tagline */}
-      <text
-        x="71"
-        y="49"
-        fill="#dbeafe"
-        fontFamily="system-ui, -apple-system, Segoe UI, sans-serif"
-        fontWeight="600"
-        fontSize="5.4"
-        letterSpacing="0.9"
-      >
-        TOTAL IT SOLUTION
-      </text>
-    </svg>
+    <span className="inline-flex items-center gap-2.5">
+      <span className="inline-flex items-center justify-center rounded-md bg-white px-2 py-1 shadow-sm">
+        <Image
+          src="/images/city-computer-logo.webp"
+          alt="City Computer Nabinagar"
+          width={42}
+          height={44}
+          unoptimized
+          priority
+          className="h-9 sm:h-10 w-auto object-contain"
+        />
+      </span>
+      <span className="hidden sm:flex flex-col leading-tight text-left">
+        <span className="text-sm font-extrabold tracking-tight text-white">
+          City Computer
+        </span>
+        <span className="text-[11px] font-semibold text-blue-100">
+          Nabinagar
+        </span>
+      </span>
+    </span>
   );
 }
 
@@ -234,10 +168,10 @@ export function Header() {
 
             <Link
               href="/"
-              aria-label="Star Tech Home"
+              aria-label="City Computer Nabinagar Home"
               className="inline-flex items-center rounded-control focus-visible:outline-2 focus-visible:outline-brand-orange"
             >
-              <StarTechLogo />
+              <CityComputerLogo />
             </Link>
           </div>
 

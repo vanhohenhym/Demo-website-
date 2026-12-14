@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-12-14] - City Computer Nabinagar Branding, WebP Logo, Map Location & Phone
+### Added
+- `public/images/city-computer-logo.webp`: Added lossless, high-resolution (`530×556`) WebP brand logo faithfully upscaled from the supplied City Computer artwork with zero visual alteration.
+### Changed
+- `components/layout/Header.tsx`: Replaced the SVG Star Tech logo with `<CityComputerLogo />` rendering `/images/city-computer-logo.webp` (`unoptimized priority`) inside a crisp white rounded badge alongside `City Computer / Nabinagar`.
+- `components/layout/Footer.tsx`, `components/home/StoreLocatorBanner.tsx`, `app/contact/page.tsx`: Updated phone number to `01818-149011` (`tel:+8801818149011`), store location links to `https://share.google/lW1dRTzl4SEHZahKz` (`Nabinagar, Savar, Dhaka, Bangladesh`), and showroom branding to `City Computer Nabinagar`.
+- `lib/seo/metadata.ts`, `lib/seo/schema.ts`, `app/opengraph-image.tsx`, `app/page.tsx`, `components/home/EditorialSeoSection.tsx`, `components/contact/ContactForm.tsx`, `lib/contact/handler.ts`, `app/pc-builder/page.tsx`, `app/privacy-policy/page.tsx`, `app/terms/page.tsx`, `app/admin/page.tsx`, `components/admin/AdminLoginCard.tsx`, `tests/contact/contact.test.ts`: Updated site name, JSON-LD organization schema logo/telephone/sameAs, OpenGraph image, legal copy, and contact fallback messaging to `City Computer Nabinagar` and `01818-149011`.
+
 ## [2026-12-14] - Interactive Hero Side Promotional Banners
 ### Added
 - `public/images/hero/promo-laptop-collection.webp` & `public/images/hero/promo-gaming-accessories.webp`: Added dedicated WebP artwork for the two right-hand Hero promotional banners.

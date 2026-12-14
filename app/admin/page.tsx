@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = constructMetadata({
   title: "Custom CMS Admin",
   description:
-    "Internal Star Tech Demo CMS Admin dashboard for managing catalog products, specifications, media, and categories.",
+    "Internal City Computer Nabinagar CMS Admin dashboard for managing catalog products, specifications, media, and categories.",
   path: "/admin",
   noIndex: true,
   noFollow: true,

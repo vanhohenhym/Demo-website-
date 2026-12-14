@@ -7,21 +7,17 @@ export function getOrganizationSchema() {
     "@type": "Organization",
     name: SITE_NAME,
     url: BASE_URL,
-    logo: `${BASE_URL}/opengraph-image`,
+    logo: `${BASE_URL}/images/city-computer-logo.webp`,
     contactPoint: [
       {
         "@type": "ContactPoint",
-        telephone: "+880-9678002003",
+        telephone: "+880-1818-149011",
         contactType: "customer service",
         areaServed: "BD",
         availableLanguage: ["en", "bn"],
       },
     ],
-    sameAs: [
-      "https://www.facebook.com/star.tech.ltd",
-      "https://www.youtube.com/@StarTechLtd",
-      "https://www.instagram.com/startech.com.bd",
-    ],
+    sameAs: ["https://share.google/lW1dRTzl4SEHZahKz"],
   };
 }
 
