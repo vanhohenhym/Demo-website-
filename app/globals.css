@@ -167,6 +167,27 @@ body {
   border-color: #dc2626;
 }
 
+/* Interactive Promo Banner Ambient Float (opt-in only for no-preference) */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes promo-float {
+    0%,
+    100% {
+      transform: translate3d(0, 0, 0) scale(1.01);
+    }
+    50% {
+      transform: translate3d(0, -5px, 0) scale(1.025);
+    }
+  }
+
+  .promo-banner-float {
+    animation: promo-float 7s ease-in-out infinite;
+  }
+
+  .promo-banner-float[data-paused="true"] {
+    animation-play-state: paused;
+  }
+}
+
 /* Print styles for PC Builder */
 @media print {
   header,

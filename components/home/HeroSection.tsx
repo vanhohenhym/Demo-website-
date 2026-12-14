@@ -2,106 +2,12 @@
 
 import React, { useEffect, useRef } from "react";
 import Link from "next/link";
-import { ArrowRight, MousePointerClick } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { InteractivePromoBanner } from "./InteractivePromoBanner";
 
 export interface HeroSectionProps {
   /** Path to the looping hero WebM video asset. Defaults to `/videos/hero-gaming-setup.webm`. */
   videoSrc?: string;
-}
-
-function PromoFeedbackArt() {
-  return (
-    <svg
-      viewBox="0 0 340 220"
-      preserveAspectRatio="xMidYMid slice"
-      className="absolute inset-0 h-full w-full pointer-events-none"
-      aria-hidden="true"
-      focusable="false"
-    >
-      <defs>
-        <radialGradient id="fb-glow" cx="50%" cy="45%" r="65%">
-          <stop offset="0%" stopColor="#2563EB" stopOpacity="0.65" />
-          <stop offset="100%" stopColor="#1E3A8A" stopOpacity="0" />
-        </radialGradient>
-      </defs>
-      <rect width="340" height="220" fill="url(#fb-glow)" />
-      <g fill="#60A5FA" opacity="0.28">
-        <polygon points="36,158 46,138 56,158 76,168 56,178 46,198 36,178 16,168" />
-        <polygon points="282,118 289,104 296,118 310,125 296,132 289,146 282,132 268,125" />
-      </g>
-      <circle cx="298" cy="42" r="42" fill="#60A5FA" opacity="0.1" />
-      <circle cx="38" cy="36" r="32" fill="#93C5FD" opacity="0.1" />
-    </svg>
-  );
-}
-
-function LaptopGiftCollageSvg() {
-  return (
-    <svg
-      viewBox="0 0 118 58"
-      className="h-12 w-auto flex-shrink-0"
-      aria-hidden="true"
-      focusable="false"
-    >
-      <rect
-        x="44"
-        y="8"
-        width="52"
-        height="33"
-        rx="3"
-        fill="#0f172a"
-        stroke="#334155"
-        strokeWidth="1.5"
-      />
-      <rect x="47" y="11" width="46" height="27" rx="1.5" fill="#2563EB" />
-      <path d="M 47 38 L 93 11 L 93 38 Z" fill="#60A5FA" opacity="0.35" />
-      <path d="M 36 42 L 104 42 L 100 46 L 40 46 Z" fill="#475569" />
-
-      <rect x="6" y="14" width="26" height="34" rx="5" fill="#1e293b" />
-      <rect x="10" y="20" width="18" height="11" rx="2" fill="#334155" />
-      <line
-        x1="12"
-        y1="24"
-        x2="26"
-        y2="24"
-        stroke="#F97316"
-        strokeWidth="1.5"
-        strokeLinecap="round"
-      />
-
-      <rect
-        x="94"
-        y="22"
-        width="16"
-        height="20"
-        rx="4"
-        fill="#0f172a"
-        stroke="#F97316"
-        strokeWidth="1.4"
-      />
-      <circle cx="102" cy="32" r="4" fill="#60A5FA" opacity="0.85" />
-
-      <rect
-        x="26"
-        y="34"
-        width="13"
-        height="18"
-        rx="6.5"
-        fill="#F8FAFC"
-        stroke="#E2E8F0"
-        strokeWidth="1.2"
-      />
-      <line
-        x1="32.5"
-        y1="37"
-        x2="32.5"
-        y2="42"
-        stroke="#F97316"
-        strokeWidth="1.5"
-        strokeLinecap="round"
-      />
-    </svg>
-  );
 }
 
 export function HeroSection({
@@ -181,78 +87,25 @@ export function HeroSection({
 
       {/* Right Column: 2 Stacked Promotional Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4 lg:gap-5">
-        {/* Top Promo Card: Customer Feedback / Opinion & Complain */}
-        <Link
-          href="/contact"
-          className="relative overflow-hidden rounded-card bg-gradient-to-br from-brand-blue via-brand-blueDark to-brand-navy text-white p-6 flex flex-col items-center justify-center text-center shadow-card hover:shadow-cardHover transition-shadow group min-h-[210px]"
-        >
-          <PromoFeedbackArt />
-          <div className="relative z-10 flex flex-col items-center">
-            <span className="text-xs font-medium text-blue-100 tracking-wide">
-              About Star Tech
-            </span>
-            <h2 className="mt-1.5 text-2xl font-extrabold leading-tight tracking-tight text-white">
-              Feedback or
-              <br />
-              Complaint
-            </h2>
-            <span className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-brand-orange group-hover:bg-brand-orangeHover px-5 py-2 text-xs font-bold text-white shadow-md transition-colors">
-              <span>Share Here</span>
-              <MousePointerClick className="h-3.5 w-3.5" aria-hidden="true" />
-            </span>
-          </div>
-        </Link>
-
-        {/* Bottom Promo Card: Laptop Mela / Festival */}
-        <Link
+        <InteractivePromoBanner
+          theme="blue"
           href="/category/laptop"
-          className="relative overflow-hidden rounded-card bg-gradient-to-br from-brand-orange to-brand-orangeHover text-white pt-5 px-4 pb-4 flex flex-col items-center justify-between text-center shadow-card hover:shadow-cardHover transition-shadow group min-h-[210px]"
-        >
-          <svg
-            viewBox="0 0 340 220"
-            preserveAspectRatio="xMidYMid slice"
-            className="absolute inset-0 h-full w-full pointer-events-none"
-            aria-hidden="true"
-            focusable="false"
-          >
-            <g fill="#FFFFFF" opacity="0.12">
-              <polygon points="170,70 60,0 110,0" />
-              <polygon points="170,70 230,0 280,0" />
-              <polygon points="170,70 0,70 0,115" />
-              <polygon points="170,70 340,65 340,110" />
-            </g>
-            <g fill="#FED7AA" opacity="0.45">
-              <polygon points="48,34 55,44 43,46" />
-              <polygon points="292,28 300,38 286,40" />
-              <circle cx="72" cy="72" r="2.5" />
-              <circle cx="272" cy="76" r="2.5" />
-            </g>
-          </svg>
+          imageSrc="/images/hero/promo-laptop-collection.webp"
+          label="EXPLORE OUR COLLECTION"
+          heading="Power Meets Portability"
+          description="Discover laptops for work, study and gaming."
+          ctaLabel="Shop Laptops"
+        />
 
-          <div className="relative z-10 flex flex-col items-center">
-            <h2 className="text-[26px] font-black italic leading-[1.02] tracking-tight text-white drop-shadow">
-              Laptop
-              <span className="block text-orange-100">Mela</span>
-            </h2>
-            <p className="mt-1.5 text-[11px] font-medium text-orange-50">
-              Exclusive offers on selected laptops
-            </p>
-          </div>
-
-          <div className="relative z-10 mt-3 w-full rounded-control bg-brand-grayBg border border-white px-3 py-2.5 flex items-center justify-between gap-2 text-left shadow-sm group-hover:scale-[1.01] transition-transform">
-            <div>
-              <p className="text-xs font-extrabold text-brand-navy leading-tight">
-                Exciting Tech
-                <br />
-                Gifts Included
-              </p>
-              <p className="text-[9px] text-brand-textMuted mt-0.5">
-                *Terms apply
-              </p>
-            </div>
-            <LaptopGiftCollageSvg />
-          </div>
-        </Link>
+        <InteractivePromoBanner
+          theme="orange"
+          href="/category/gaming"
+          imageSrc="/images/hero/promo-gaming-accessories.webp"
+          label="LEVEL UP YOUR EXPERIENCE"
+          heading="Upgrade Your Gaming Setup"
+          description="Discover keyboards, mice, headsets and more."
+          ctaLabel="Explore Gaming"
+        />
       </div>
     </div>
   );

@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-12-14] - Interactive Hero Side Promotional Banners
+### Added
+- `public/images/hero/promo-laptop-collection.webp` & `public/images/hero/promo-gaming-accessories.webp`: Added dedicated WebP artwork for the two right-hand Hero promotional banners.
+- `components/home/InteractivePromoBanner.tsx`: Added zero-dependency `"use client"` interactive promo card component (`blue` `#2460E8` and `orange` `#FF7900` themes) featuring `requestAnimationFrame` cursor-tracking 3D tilt (`±3.5deg`), `-6px` lift + `1.02` scale + theme-colored hover glow, `240px` cursor-following radial spotlight, unoptimized artwork with `promo-float` ambient motion transitioning to `1.10` zoom + `±8px` mouse parallax, strong left dark scrim for crisp white typography, `focus-visible` keyboard ring, and full disablement on touch devices and under `prefers-reduced-motion: reduce`.
+### Changed
+- `components/home/HeroSection.tsx`: Replaced the two right-hand static SVG promo cards (`PromoFeedbackArt`, `LaptopGiftCollageSvg`, unused `MousePointerClick`) with `<InteractivePromoBanner />` cards for `"Power Meets Portability"` (`/category/laptop`, blue theme) and `"Upgrade Your Gaming Setup"` (`/category/gaming`, orange theme) while leaving the left hero video banner untouched.
+- `app/globals.css`: Added `@keyframes promo-float` and `.promo-banner-float` gated inside `@media (prefers-reduced-motion: no-preference)`.
+- Updated `docs/COMPONENTS.md` and `docs/CHANGELOG.md`.
+
 ## [2026-12-14] - 60/30/10 Storefront Color System Refresh (`#2563EB` / `#F8FAFC` / `#F97316`)
 ### Changed
 - **Design Tokens & Layout**: Unified the public storefront palette to 60% Primary Blue (`#2563EB`, `#1D4ED8`, `#1E3A8A`, `#172554`), 30% Light Gray (`#F8FAFC`, `#E2E8F0`), and 10% Tech Orange (`#F97316`, `#EA580C`) across `tailwind.config.ts`, `app/globals.css`, `components/layout/*`, `components/ui/*`, and `components/home/*` while leaving `/admin` untouched.
