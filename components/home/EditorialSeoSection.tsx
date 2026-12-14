@@ -270,8 +270,8 @@ export function EditorialSeoSection({
               City Computer Nabinagar believes the most in customer satisfaction. To meet the surging demand for
               online shopping from Bangladesh, we launched our{" "}
               <EditorialLink href="/">E-Commerce</EditorialLink> website. Our highly trusted online
-              shop has been regarded as one of the best E-Commerce websites with most visits. Star
-              Tech is revolutionizing online shopping in Bangladesh, featuring a brilliant search
+              shop has been regarded as one of the best E-Commerce websites with most visits. City
+              Computer Nabinagar is revolutionizing online shopping in Bangladesh, featuring a brilliant search
               engine that helps our valued customers find their desired tech,{" "}
               <EditorialLink href="/category/gaming">gaming</EditorialLink> gear, and custom rigs
               with ease. From our interactive{" "}
